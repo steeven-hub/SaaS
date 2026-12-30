@@ -18,12 +18,12 @@ Le site HTML Final contient quatre pages reliées par le menu : `index.html`, `a
 dans Figma avec les frames correspondantes ; elle ne fait pas partie des 6 interactions du
 prototype local.
 
-## Import dans Figma
+## Fichier Figma
 
-1. Créez un fichier Figma « Portfolio — Wilson Bienvenu SOGBOSSI ».
-2. Importez les deux SVG de `../exports_stitch/` comme frames desktop et mobile.
-3. Créez les frames Projets, À propos et Contact à partir du prototype local et du site final.
-4. Reliez les 6 interactions ci-dessus et la navigation entre les pages avec Figma Prototype.
-5. Exportez un lien de prototype et collez-le dans le README avant la remise.
+Le fichier Figma « Portfolio — Wilson Bienvenu SOGBOSSI » a été finalisé manuellement.
+Lien fourni :
 
-> Le connecteur Figma disponible dans cet environnement permet seulement de lire ou commenter un fichier existant. Il ne permet pas de créer le fichier Figma ; le prototype local ne doit donc pas être présenté comme un lien Figma publié.
+https://www.figma.com/design/m2X0rb8Bhk85rOidbM8l2y/Portfolio-%E2%80%94-Wilson-Bienvenu-SOGBOSSI?node-id=1-2&t=UfON9kHw2XW9VKB9-1
+
+Les interactions à recréer dans ce fichier sont celles du tableau ci-dessus. Le prototype
+HTML local reste distinct du fichier Figma.

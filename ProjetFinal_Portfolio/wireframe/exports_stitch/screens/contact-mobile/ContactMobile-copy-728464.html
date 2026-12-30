@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact v2 — Mobile (390px) | Wireframe Portfolio WBS</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #ffffff;
+      color: #171717;
+      font-size: 16px;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 3px solid #171717;
+      outline-offset: 2px;
+    }
+    .wf-page { width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
+    .wf-badge-bar {
+      background-color: #f5f5f5; border-bottom: 1px solid #a3a3a3; padding: 6px 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .wf-tag {
+      display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px; font-weight: 700; color: #262626; background-color: #e5e5e5;
+      border: 1px solid #737373; padding: 1px 6px; margin-right: 6px; vertical-align: middle;
+    }
+    .wf-header { border-bottom: 2px solid #171717; background-color: #fafafa; }
+    .wf-header-top { padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; }
+    .wf-logo {
+      font-weight: 700; font-size: 18px; letter-spacing: 0.04em; border: 2px solid #171717;
+      padding: 6px 14px; min-height: 44px; display: inline-flex; align-items: center;
+      background-color: #ffffff; text-decoration: none; color: #171717;
+    }
+    .wf-menu-btn {
+      font-family: inherit; font-size: 16px; font-weight: 700; padding: 8px 14px;
+      min-height: 44px; min-width: 44px; border: 2px solid #171717;
+      background-color: #ffffff; color: #171717; cursor: pointer;
+    }
+    .wf-nav-mobile {
+      border-top: 1px solid #a3a3a3; padding: 10px 16px; display: flex; flex-wrap: wrap;
+      gap: 8px 16px; list-style: none; background-color: #f5f5f5;
+    }
+    .wf-nav-mobile a {
+      text-decoration: none; color: #171717; font-size: 16px; padding: 8px 4px;
+      min-height: 44px; display: inline-flex; align-items: center; border-bottom: 2px solid transparent;
+    }
+    .wf-nav-mobile a.is-active { font-weight: 700; border-bottom: 2px solid #171717; }
+    .wf-section { padding: 28px 16px; border-bottom: 1px solid #a3a3a3; }
+    .wf-section-alt { background-color: #fafafa; }
+    h1 { font-size: 24px; font-weight: 700; line-height: 1.25; margin-bottom: 6px; }
+    .wf-subtitle { font-size: 18px; font-weight: 600; color: #262626; margin-bottom: 12px; }
+    h2 { font-size: 20px; font-weight: 700; line-height: 1.3; margin-bottom: 16px; }
+    h3 { font-size: 17px; font-weight: 600; line-height: 1.35; margin-bottom: 6px; }
+    p { font-size: 16px; color: #262626; }
+    .wf-cta-col { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+    .wf-btn-primary {
+      display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px;
+      padding: 12px 16px; background-color: #171717; color: #ffffff; border: 2px solid #171717;
+      font-size: 16px; font-weight: 600; text-decoration: none; cursor: pointer;
+    }
+    .wf-btn-secondary {
+      display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px;
+      padding: 12px 16px; background-color: #ffffff; color: #171717; border: 2px solid #171717;
+      font-size: 16px; font-weight: 600; text-decoration: none;
+    }
+    .wf-form { display: flex; flex-direction: column; gap: 16px; margin-bottom: 20px; }
+    .wf-req-note { font-size: 16px; color: #262626; margin-bottom: 14px; }
+    .wf-field { display: flex; flex-direction: column; gap: 6px; }
+    .wf-field label { font-size: 16px; font-weight: 600; color: #171717; }
+    .wf-req { font-weight: 700; color: #171717; }
+    .wf-field input,
+    .wf-field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 2px solid #525252;
+      background-color: #ffffff; font-family: inherit; font-size: 16px; color: #171717;
+    }
+    .wf-field textarea { min-height: 110px; }
+    .wf-error-hint {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      background-color: #f5f5f5; border-left: 3px solid #171717; padding: 4px 8px;
+    }
+    .wf-confirm-box {
+      border: 2px dashed #171717; background-color: #f5f5f5; padding: 12px 14px;
+      font-size: 16px; color: #171717;
+    }
+    .wf-card { background-color: #ffffff; border: 1px solid #525252; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+    .wf-footer { background-color: #f5f5f5; padding: 24px 16px; display: flex; flex-direction: column; gap: 14px; }
+    .wf-footer-nav { display: flex; flex-wrap: wrap; gap: 10px 16px; list-style: none; }
+    .wf-footer-nav a { font-size: 16px; color: #171717; text-decoration: underline; padding: 4px 0; }
+    .wf-copyright { font-size: 16px; color: #262626; }
+  </style>
+</head>
+<body>
+  <div class="wf-page">
+    <div class="wf-badge-bar">
+      <span>WIREFRAME v2 — CONTACT</span>
+      <span>MOBILE 390 PX</span>
+    </div>
+
+    <!-- Header commun mobile -->
+    <header class="wf-header">
+      <div class="wf-header-top">
+        <a href="../accueil-mobile/AccueilMobile-copy-223a66.html" class="wf-logo">WBS</a>
+        <button type="button" class="wf-menu-btn" aria-expanded="true" aria-controls="nav-mobile">Menu</button>
+      </div>
+      <nav id="nav-mobile" aria-label="Navigation principale">
+        <ul class="wf-nav-mobile">
+          <li><a href="../accueil-mobile/AccueilMobile-copy-223a66.html">Accueil</a></li>
+          <li><a href="../a-propos-mobile/AProposMobile-copy-81da93.html">À propos</a></li>
+          <li><a href="../accueil-mobile/AccueilMobile-copy-223a66.html#competences-m">Compétences</a></li>
+          <li><a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html">Projets</a></li>
+          <li><a href="ContactMobile-copy-728464.html" class="is-active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="wf-section" aria-labelledby="contact-m-hero">
+        <h1 id="contact-m-hero"><span class="wf-tag">H1</span>Wilson Bienvenu SOGBOSSI</h1>
+        <p class="wf-subtitle">Développeur web débutant</p>
+        <p>Vous souhaitez échanger à propos d'un projet web ou d'une opportunité ? Utilisez le formulaire ci-dessous.</p>
+        <div class="wf-cta-col">
+          <a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html" class="wf-btn-primary">Voir mes projets</a>
+          <a href="#formulaire-contact-m" class="wf-btn-secondary">Me contacter</a>
+        </div>
+      </section>
+
+      <!-- Section Contact -->
+      <section id="formulaire-contact-m" class="wf-section wf-section-alt" aria-labelledby="contact-m-form">
+        <h2 id="contact-m-form"><span class="wf-tag">H2</span>Formulaire de contact</h2>
+        <p class="wf-req-note">Les champs marqués <span class="wf-req">*</span> sont obligatoires.</p>
+        <form class="wf-form" action="#" method="post" novalidate>
+          <div class="wf-field">
+            <label for="nom-cm">Nom <span class="wf-req">* (obligatoire)</span></label>
+            <input id="nom-cm" name="nom" type="text" required aria-required="true" placeholder="Votre nom complet">
+            <span class="wf-error-hint">[Erreur] Veuillez saisir votre nom complet.</span>
+          </div>
+          <div class="wf-field">
+            <label for="email-cm">E-mail <span class="wf-req">* (obligatoire)</span></label>
+            <input id="email-cm" name="email" type="email" required aria-required="true" placeholder="exemple@domaine.com">
+            <span class="wf-error-hint">[Erreur] Veuillez saisir un e-mail valide.</span>
+          </div>
+          <div class="wf-field">
+            <label for="message-cm">Message <span class="wf-req">* (obligatoire)</span></label>
+            <textarea id="message-cm" name="message" required aria-required="true" placeholder="Décrivez votre demande..."></textarea>
+            <span class="wf-error-hint">[Erreur] Veuillez rédiger votre message.</span>
+          </div>
+          <button type="submit" class="wf-btn-primary">Envoyer</button>
+          <div class="wf-confirm-box" role="status">
+            <strong>[Confirmation après envoi]</strong> Merci, votre message a bien été envoyé.
+          </div>
+        </form>
+
+        <aside class="wf-card">
+          <h3><span class="wf-tag">H3</span>Coordonnées de démonstration</h3>
+          <p><strong>Nom :</strong> Wilson Bienvenu SOGBOSSI</p>
+          <p><strong>Statut :</strong> Développeur web débutant</p>
+          <p><strong>Disponibilité :</strong> Ouvert aux échanges</p>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Footer commun mobile -->
+    <footer class="wf-footer">
+      <nav aria-label="Navigation secondaire">
+        <ul class="wf-footer-nav">
+          <li><a href="../accueil-mobile/AccueilMobile-copy-223a66.html">Accueil</a></li>
+          <li><a href="../a-propos-mobile/AProposMobile-copy-81da93.html">À propos</a></li>
+          <li><a href="../accueil-mobile/AccueilMobile-copy-223a66.html#competences-m">Compétences</a></li>
+          <li><a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html">Projets</a></li>
+          <li><a href="ContactMobile-copy-728464.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="wf-copyright">© 2026 Wilson Bienvenu SOGBOSSI — Wireframe Low-Fidelity v2</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets v2 — Mobile (390px) | Wireframe Portfolio WBS</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #ffffff;
+      color: #171717;
+      font-size: 16px;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    a:focus-visible, button:focus-visible { outline: 3px solid #171717; outline-offset: 2px; }
+    .wf-page { width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
+    .wf-badge-bar {
+      background-color: #f5f5f5; border-bottom: 1px solid #a3a3a3; padding: 6px 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .wf-tag {
+      display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px; font-weight: 700; color: #262626; background-color: #e5e5e5;
+      border: 1px solid #737373; padding: 1px 6px; margin-right: 6px; vertical-align: middle;
+    }
+    .wf-header { border-bottom: 2px solid #171717; background-color: #fafafa; }
+    .wf-header-top { padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; }
+    .wf-logo {
+      font-weight: 700; font-size: 18px; letter-spacing: 0.04em; border: 2px solid #171717;
+      padding: 6px 14px; min-height: 44px; display: inline-flex; align-items: center;
+      background-color: #ffffff; text-decoration: none; color: #171717;
+    }
+    .wf-menu-btn {
+      font-family: inherit; font-size: 16px; font-weight: 700; padding: 8px 14px;
+      min-height: 44px; min-width: 44px; border: 2px solid #171717;
+      background-color: #ffffff; color: #171717; cursor: pointer;
+    }
+    .wf-nav-mobile {
+      border-top: 1px solid #a3a3a3; padding: 10px 16px; display: flex; flex-wrap: wrap;
+      gap: 8px 16px; list-style: none; background-color: #f5f5f5;
+    }
+    .wf-nav-mobile a {
+      text-decoration: none; color: #171717; font-size: 16px; padding: 8px 4px;
+      min-height: 44px; display: inline-flex; align-items: center; border-bottom: 2px solid transparent;
+    }
+    .wf-nav-mobile a.is-active { font-weight: 700; border-bottom: 2px solid #171717; }
+    .wf-section { padding: 28px 16px; border-bottom: 1px solid #a3a3a3; }
+    .wf-section-alt { background-color: #fafafa; }
+    h1 { font-size: 24px; font-weight: 700; line-height: 1.25; margin-bottom: 6px; }
+    .wf-subtitle { font-size: 18px; font-weight: 600; color: #262626; margin-bottom: 12px; }
+    h2 { font-size: 20px; font-weight: 700; line-height: 1.3; margin-bottom: 16px; }
+    h3 { font-size: 17px; font-weight: 600; line-height: 1.35; margin-bottom: 6px; }
+    p { font-size: 16px; color: #262626; }
+    .wf-cta-col { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+    .wf-btn-primary {
+      display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px;
+      padding: 12px 16px; background-color: #171717; color: #ffffff; border: 2px solid #171717;
+      font-size: 16px; font-weight: 600; text-decoration: none;
+    }
+    .wf-btn-secondary {
+      display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px;
+      padding: 12px 16px; background-color: #ffffff; color: #171717; border: 2px solid #171717;
+      font-size: 16px; font-weight: 600; text-decoration: none;
+    }
+    .wf-img-box {
+      width: 100%; background-color: #e5e5e5; border: 1px solid #525252;
+      position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 6px; padding: 10px; overflow: hidden;
+    }
+    .wf-img-box svg { position: absolute; inset: 0; width: 100%; height: 100%; stroke: #a3a3a3; stroke-width: 1; }
+    .wf-img-label {
+      position: relative; z-index: 1; background-color: #ffffff; border: 1px solid #525252;
+      padding: 4px 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #171717; text-align: center;
+    }
+    .wf-stack { display: flex; flex-direction: column; gap: 16px; }
+    .wf-card { background-color: #ffffff; border: 1px solid #525252; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+    .wf-meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      background-color: #f5f5f5; border: 1px solid #a3a3a3; padding: 4px 8px;
+    }
+    .wf-link {
+      font-size: 16px; font-weight: 600; color: #171717; text-decoration: underline;
+      padding: 8px 0; min-height: 44px; display: inline-flex; align-items: center;
+    }
+    .wf-footer { background-color: #f5f5f5; padding: 24px 16px; display: flex; flex-direction: column; gap: 14px; }
+    .wf-footer-nav { display: flex; flex-wrap: wrap; gap: 10px 16px; list-style: none; }
+    .wf-footer-nav a { font-size: 16px; color: #171717; text-decoration: underline; padding: 4px 0; }
+    .wf-copyright { font-size: 16px; color: #262626; }
+  </style>
+</head>
+<body>
+  <div class="wf-page">
+    <div class="wf-badge-bar">
+      <span>WIREFRAME v2 — PROJETS</span>
+      <span>MOBILE 390 PX</span>
+    </div>
+
+    <!-- Header commun mobile -->
+    <header class="wf-header">
+      <div class="wf-header-top">
+        <a href="../accueil-mobile/AccueilMobile-copy-223a66.html" class="wf-logo">WBS</a>
+        <button type="button" class="wf-menu-btn" aria-expanded="true" aria-controls="nav-mobile">Menu</button>
+      </div>
+      <nav id="nav-mobile" aria-label="Navigation principale">
+        <ul class="wf-nav-mobile">
+          <li><a href="../accueil-mobile/AccueilMobile-copy-223a66.html">Accueil</a></li>
+          <li><a href="../a-propos-mobile/AProposMobile-copy-81da93.html">À propos</a></li>
+          <li><a href="../accueil-mobile/AccueilMobile-copy-223a66.html#competences-m">Compétences</a></li>
+          <li><a href="ProjetsMobile-copy-4c3e5d.html" class="is-active" aria-current="page">Projets</a></li>
+          <li><a href="../contact-mobile/ContactMobile-copy-728464.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="wf-section" aria-labelledby="projets-m-hero">
+        <h1 id="projets-m-hero"><span class="wf-tag">H1</span>Wilson Bienvenu SOGBOSSI</h1>
+        <p class="wf-subtitle">Développeur web débutant</p>
+        <p>Sélection de trois projets de démonstration réalisés pour pratiquer HTML, CSS et les bases de JavaScript.</p>
+        <div class="wf-cta-col">
+          <a href="#liste-projets-m" class="wf-btn-primary">Voir mes projets</a>
+          <a href="../contact-mobile/ContactMobile-copy-728464.html" class="wf-btn-secondary">Me contacter</a>
+        </div>
+      </section>
+
+      <!-- Section Projets -->
+      <section id="liste-projets-m" class="wf-section wf-section-alt" aria-labelledby="projets-m-list">
+        <h2 id="projets-m-list"><span class="wf-tag">H2</span>Projets de démonstration</h2>
+        <div class="wf-stack">
+          <article class="wf-card" id="p1">
+            <div class="wf-img-box" style="height: 150px;" role="img" aria-label="Aperçu du site vitrine Boulangerie">
+              <svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
+                <line x1="0" y1="0" x2="320" y2="150" />
+                <line x1="320" y1="0" x2="0" y2="150" />
+              </svg>
+              <span class="wf-img-label">[Image projet 1]</span>
+              <span class="wf-img-label">alt="Aperçu du site vitrine Boulangerie"</span>
+            </div>
+            <h3><span class="wf-tag">H3</span>Site vitrine — Boulangerie</h3>
+            <div class="wf-meta">Rôle : Intégration HTML / CSS</div>
+            <p>Page d'accueil et page produits pour une boulangerie fictive avec horaires et formulaire simple.</p>
+            <a href="#p1" class="wf-link">Consulter le projet : Site vitrine Boulangerie</a>
+          </article>
+
+          <article class="wf-card" id="p2">
+            <div class="wf-img-box" style="height: 150px;" role="img" aria-label="Aperçu de l'application Liste de tâches">
+              <svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
+                <line x1="0" y1="0" x2="320" y2="150" />
+                <line x1="320" y1="0" x2="0" y2="150" />
+              </svg>
+              <span class="wf-img-label">[Image projet 2]</span>
+              <span class="wf-img-label">alt="Aperçu de l'application Liste de tâches"</span>
+            </div>
+            <h3><span class="wf-tag">H3</span>Liste de tâches interactive</h3>
+            <div class="wf-meta">Rôle : HTML / CSS / JavaScript</div>
+            <p>Application de démonstration pour ajouter, cocher et supprimer des tâches quotidiennes.</p>
+            <a href="#p2" class="wf-link">Consulter le projet : Liste de tâches interactive</a>
+          </article>
+
+          <article class="wf-card" id="p3">
+            <div class="wf-img-box" style="height: 150px;" role="img" aria-label="Aperçu de la page Association">
+              <svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
+                <line x1="0" y1="0" x2="320" y2="150" />
+                <line x1="320" y1="0" x2="0" y2="150" />
+              </svg>
+              <span class="wf-img-label">[Image projet 3]</span>
+              <span class="wf-img-label">alt="Aperçu de la page Association"</span>
+            </div>
+            <h3><span class="wf-tag">H3</span>Page d'accueil — Association</h3>
+            <div class="wf-meta">Rôle : Wireframe &amp; Intégration</div>
+            <p>Page principale d'une association culturelle fictive avec présentation des activités.</p>
+            <a href="#p3" class="wf-link">Consulter le projet : Page Association</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer commun mobile -->
+    <footer class="wf-footer">
+      <nav aria-label="Navigation secondaire">
+        <ul class="wf-footer-nav">
+          <li><a href="../accueil-mobile/AccueilMobile-copy-223a66.html">Accueil</a></li>
+          <li><a href="../a-propos-mobile/AProposMobile-copy-81da93.html">À propos</a></li>
+          <li><a href="../accueil-mobile/AccueilMobile-copy-223a66.html#competences-m">Compétences</a></li>
+          <li><a href="ProjetsMobile-copy-4c3e5d.html">Projets</a></li>
+          <li><a href="../contact-mobile/ContactMobile-copy-728464.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="wf-copyright">© 2026 Wilson Bienvenu SOGBOSSI — Wireframe Low-Fidelity v2</p>
+    </footer>
+  </div>
+</body>
+</html>
