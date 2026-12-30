@@ -17,13 +17,16 @@ pour former un ensemble navigable. Les noms des fichiers joints sont conservés 
 
 Les anciens liens Stitch relatifs ont été remplacés par des liens entre ces huit pages.
 Chaque document contient un seul H1, des titres H2/H3, des labels associés et des références
-ARIA vérifiées. Les cartes de projets portent les ancres utilisées par les liens Accueil ↔ Projets.
+ARIA vérifiées. Les cartes de projets conservent leurs ancres historiques ; des alias reprennent
+aussi les ancres des projets du site final. Les textes visibles du main sont alignés sur les
+quatre pages de ProjetFinal_Portfolio/site/.
 
 CSS, JS ET IMAGES
 -----------------
 - Le CSS de mise en page des maquettes reste intégré dans chaque HTML.
 - assets/wireframes.css ajoute les styles communs des images, du menu et des messages.
-- assets/wireframes.js gère le menu mobile et la validation locale des formulaires.
+- assets/wireframes.js gère le menu mobile, la validation locale des formulaires, les filtres
+  des projets, l’année et le retour en haut.
 - Les seize emplacements d’image des six maquettes concernées utilisent les quatre JPG
   optimisés du dossier ../../site/assets/images/. Les deux maquettes Contact n’ont pas
   d’emplacement image dans la maquette fournie.
@@ -44,11 +47,13 @@ Les formulaires sont des démonstrations front-end : aucune donnée n’est tran
 JavaScript, les boutons d’envoi des maquettes restent désactivés et les messages illustrent
 les états ; le site principal dans ../../site/ possède sa propre validation complète.
 
-Les fichiers wireframe-desktop.svg et wireframe-mobile.svg sont des archives low-fidelity v1.
-Ils ne sont pas la référence v2 ; les huit pages HTML ci-dessus sont la référence intégrée.
+Les fichiers wireframe-desktop.svg et wireframe-mobile.svg sont des synthèses low-fidelity v2
+alignées sur le site final. Les huit pages HTML ci-dessus restent la référence complète des
+huit écrans ; les SVG résument le hero, les sections, les projets et le contact.
 
 CONTRÔLES
 ---------
 Les liens, ressources, ancres, identifiants, labels, références ARIA, H1 et alternatives sont
-contrôlés statiquement. Les interactions sont testées avec jsdom ; le détail et les limites
-des tests sont consignés dans ../../README.txt.
+contrôlés statiquement. La comparaison des textes du main avec le site final ne remonte aucun
+texte manquant. Les interactions sont testées avec jsdom ; le détail et les limites des tests
+sont consignés dans ../../README.txt. Les deux SVG sont validés comme XML.

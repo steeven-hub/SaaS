@@ -130,4 +130,41 @@
       });
     });
   });
+
+  // Les maquettes reprennent aussi les trois interactions du site final qui
+  // étaient absentes des anciens exports : année, filtres et retour en haut.
+  document.querySelectorAll('[data-year]').forEach((element) => {
+    element.textContent = String(new Date().getFullYear());
+  });
+
+  document.querySelectorAll('[data-project-filter]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const filter = button.dataset.projectFilter;
+      let count = 0;
+      document.querySelectorAll('[data-project-filter]').forEach((candidate) => {
+        const active = candidate === button;
+        candidate.classList.toggle('is-active', active);
+        candidate.setAttribute('aria-pressed', String(active));
+      });
+      document.querySelectorAll('[data-project-category]').forEach((card) => {
+        const categories = (card.dataset.projectCategory || '').split(/\s+/);
+        const show = filter === 'all' || categories.includes(filter);
+        card.hidden = !show;
+        if (show) count += 1;
+      });
+      const status = document.querySelector('[data-filter-status]');
+      if (status) status.textContent = `${count} projet${count > 1 ? 's' : ''} affiché${count > 1 ? 's' : ''}.`;
+    });
+  });
+
+  const backToTop = document.querySelector('[data-back-to-top]');
+  if (backToTop) {
+    const updateBackToTop = () => { backToTop.hidden = window.scrollY < 400; };
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    updateBackToTop();
+    backToTop.addEventListener('click', () => {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  }
 })();

@@ -1,46 +1,40 @@
-PROMPT V2 — WIREFRAME LOW-FIDELITY AMÉLIORÉ
+PROMPT V2 — WIREFRAME LOW-FIDELITY ALIGNÉ SUR LE SITE FINAL
 
-Pars de la maquette low-fidelity v1 et améliore-la pour produire la version v2 du portfolio de Wilson Bienvenu SOGBOSSI.
-
-Ne te contente pas de l’Accueil desktop : fournis les 8 écrans demandés, séparément et avec leurs dimensions :
+Pars des quatre pages du site final dans ProjetFinal_Portfolio/site/ et produis les huit écrans v2 demandés, séparément et avec leurs dimensions :
 
 - Accueil desktop 1200 px et mobile 390 px
 - Projets desktop 1200 px et mobile 390 px
 - À propos desktop 1200 px et mobile 390 px
 - Contact desktop 1200 px et mobile 390 px
 
-Conserve le logo WBS, la navigation, le hero, les sections À propos, Compétences, Projets et Contact, les trois cartes de projets et le footer.
+SOURCE CANONIQUE
+----------------
+Les textes visibles, l’ordre des sections, les projets, les compétences, les coordonnées et les liens doivent reprendre mot pour mot le site final :
+- index.html pour l’Accueil ;
+- projects.html pour Projets ;
+- about.html pour À propos ;
+- contact.html pour Contact.
 
-Améliorations attendues :
+Ne réutilise pas les formulations ou les projets des versions précédentes. Ne crée pas une nouvelle version de contenus.
 
-1. Hero :
-- un seul H1 court par écran : « Wilson Bienvenu SOGBOSSI »
-- un sous-titre distinct : « Développeur web débutant »
-- un texte de présentation court et lisible
-- deux CTA explicites : « Voir mes projets » et « Me contacter »
+CONTENU À REPRENDRE
+-------------------
+Accueil : H1 « Des sites web clairs, utiles et accessibles. », suivi du texte de présentation du site, des sections « Apprendre, construire, améliorer. », « Les outils de mon quotidien », « Des idées devenues interfaces » et « Travaillons ensemble ».
 
-2. Hiérarchie et navigation :
-- un seul H1 par écran, puis des H2 et H3 dans l’ordre
-- navigation cohérente entre les pages
-- sur mobile, un bouton de menu accessible et des sections empilées
+Projets : H1 « Des projets pensés pour l’usage. », filtres Tous, HTML & CSS, JavaScript et Wireframe, puis les trois projets Boulangerie, Liste de tâches interactive et Association avec leurs descriptions du site final.
 
-3. Formulaire de contact :
-- un label visible associé à chaque champ
-- les champs obligatoires clairement indiqués
-- des messages d’erreur compréhensibles
-- une zone de confirmation après l’envoi
+À propos : H1 « Je donne forme à des idées utiles. », sections « Simple à utiliser, solide à maintenir. », « Quatre compétences clés » et « Une envie d’échanger ? ».
 
-4. Responsive :
-- cartes en une colonne sur mobile
-- champs de formulaire pleine largeur
-- CTA et zones tactiles confortables
-- aucun débordement horizontal
+Contact : H1 « Une idée ? Écrivons-la ensemble. », coordonnées et section « Restons en contact » avec le formulaire de démonstration.
 
-5. Accessibilité et éco-conception :
-- contrastes lisibles et texte d’au moins 16 px
-- focus visible pour la navigation clavier
-- textes alternatifs prévus pour les images
-- liens avec des libellés explicites
-- images légères, polices système et aucune ressource externe
+Les quatre JPG fournis restent des illustrations des thèmes. Ne les présente jamais comme des captures d’écran des interfaces.
+
+CONCEPTION ET INTERACTIONS
+--------------------------
+Conserve le logo WBS, la navigation, le hero, les sections, les cartes et le footer dans un style low-fidelity. Fournis un seul H1 par écran, puis des H2/H3 dans l’ordre. Sur mobile, utilise un bouton de menu accessible et empile les cartes.
+
+Conserve les liens et les ancres fonctionnels, les filtres des projets, le retour en haut et les formulaires de démonstration. Chaque champ a un label visible associé, les champs obligatoires sont indiqués et les erreurs sont compréhensibles. Les formulaires ne transmettent aucune donnée à un serveur.
+
+Prévois des contrastes lisibles, un texte d’au moins 16 px, un focus visible, des textes alternatifs pour les images, des libellés de liens explicites, des images légères, des polices système et aucune ressource distante.
 
 Ne génère pas le code HTML/CSS/JavaScript final : il s’agit uniquement d’une maquette low-fidelity v2, avec des blocs clairs et des libellés en français.
