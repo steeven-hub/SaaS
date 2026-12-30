@@ -15,15 +15,18 @@
       min-height: 100vh;
     }
     a:focus-visible, button:focus-visible { outline: 3px solid #171717; outline-offset: 2px; }
-    .wf-page { width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
+    .wf-page {
+      width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
     .wf-badge-bar {
+      flex-wrap: wrap;
+      gap: 8px;
       background-color: #f5f5f5; border-bottom: 1px solid #a3a3a3; padding: 6px 16px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #262626;
       display: flex; justify-content: space-between; align-items: center;
     }
     .wf-tag {
       display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px; font-weight: 700; color: #262626; background-color: #e5e5e5;
+      font-size: 16px; font-weight: 700; color: #262626; background-color: #e5e5e5;
       border: 1px solid #737373; padding: 1px 6px; margin-right: 6px; vertical-align: middle;
     }
     .wf-header { border-bottom: 2px solid #171717; background-color: #fafafa; }
@@ -70,10 +73,11 @@
       position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
       gap: 6px; padding: 10px; overflow: hidden;
     }
+    .wf-img-portrait { height: 180px; }
     .wf-img-box svg { position: absolute; inset: 0; width: 100%; height: 100%; stroke: #a3a3a3; stroke-width: 1; }
     .wf-img-label {
       position: relative; z-index: 1; background-color: #ffffff; border: 1px solid #525252;
-      padding: 4px 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #171717; text-align: center;
+      padding: 4px 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #171717; text-align: center;
     }
     .wf-stack { display: flex; flex-direction: column; gap: 16px; }
     .wf-card { background-color: #ffffff; border: 1px solid #525252; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
@@ -123,7 +127,7 @@
       <section class="wf-section wf-section-alt" aria-labelledby="parcours-m-title">
         <h2 id="parcours-m-title"><span class="wf-tag">H2</span>À propos : parcours et démarche</h2>
         <div class="wf-stack">
-          <div class="wf-img-box" style="height: 180px;" role="img" aria-label="Photo de profil de Wilson Bienvenu SOGBOSSI">
+          <div class="wf-img-box wf-img-portrait" role="img" aria-label="Photo de profil de Wilson Bienvenu SOGBOSSI">
             <svg viewBox="0 0 358 180" preserveAspectRatio="none" aria-hidden="true">
               <line x1="0" y1="0" x2="358" y2="180" />
               <line x1="358" y1="0" x2="0" y2="180" />

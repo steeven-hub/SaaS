@@ -19,6 +19,7 @@
       outline-offset: 2px;
     }
     .wf-page {
+      overflow-wrap: break-word;
       width: 100%;
       max-width: 1200px;
       margin: 0 auto;
@@ -27,11 +28,13 @@
       border-right: 1px dashed #a3a3a3;
     }
     .wf-badge-bar {
+      flex-wrap: wrap;
+      gap: 8px;
       background-color: #f5f5f5;
       border-bottom: 1px solid #a3a3a3;
       padding: 8px 32px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 13px;
+      font-size: 16px;
       color: #262626;
       display: flex;
       justify-content: space-between;
@@ -40,7 +43,7 @@
     .wf-tag {
       display: inline-block;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12px;
+      font-size: 16px;
       font-weight: 700;
       color: #262626;
       background-color: #e5e5e5;
@@ -148,6 +151,8 @@
       padding: 12px;
       overflow: hidden;
     }
+    .wf-img-portrait { height: 260px; }
+    .wf-img-project { height: 170px; }
     .wf-img-box svg {
       position: absolute;
       inset: 0;
@@ -163,7 +168,7 @@
       border: 1px solid #525252;
       padding: 4px 10px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12px;
+      font-size: 16px;
       color: #171717;
       text-align: center;
     }
@@ -208,7 +213,7 @@
     .wf-field textarea { min-height: 120px; resize: vertical; }
     .wf-error-hint {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 13px;
+      font-size: 16px;
       color: #262626;
       background-color: #f5f5f5;
       border-left: 3px solid #171717;
@@ -265,11 +270,11 @@
             <p class="wf-subtitle">Développeur web débutant</p>
             <p>Je conçois et intègre des pages web simples, accessibles et éco-conçues en HTML, CSS et JavaScript.</p>
             <div class="wf-cta-row">
-              <a href="../projets-desktop/ProjetsDesktop-copy-9b5610.html" class="wf-btn-primary">Voir mes projets</a>
-              <a href="../contact-desktop/ContactDesktop-copy-7132a6.html" class="wf-btn-secondary">Me contacter</a>
+              <a href="#projets" class="wf-btn-primary">Voir mes projets</a>
+              <a href="#contact" class="wf-btn-secondary">Me contacter</a>
             </div>
           </div>
-          <div class="wf-img-box" style="height: 260px;" role="img" aria-label="Portrait de Wilson Bienvenu SOGBOSSI">
+          <div class="wf-img-box wf-img-portrait" role="img" aria-label="Portrait de Wilson Bienvenu SOGBOSSI">
             <svg viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true">
               <line x1="0" y1="0" x2="400" y2="260" />
               <line x1="400" y1="0" x2="0" y2="260" />
@@ -322,8 +327,8 @@
       <section id="projets" class="wf-section wf-section-alt" aria-labelledby="projets-title">
         <h2 id="projets-title"><span class="wf-tag">H2</span>Projets de démonstration</h2>
         <div class="wf-grid-3">
-          <article class="wf-card">
-            <div class="wf-img-box" style="height: 170px;" role="img" aria-label="Aperçu du site vitrine Boulangerie">
+          <article class="wf-card" id="projet-1">
+            <div class="wf-img-box wf-img-project" role="img" aria-label="Aperçu du site vitrine Boulangerie">
               <svg viewBox="0 0 300 170" preserveAspectRatio="none" aria-hidden="true">
                 <line x1="0" y1="0" x2="300" y2="170" />
                 <line x1="300" y1="0" x2="0" y2="170" />
@@ -332,12 +337,12 @@
               <span class="wf-img-label">alt="Aperçu du site vitrine Boulangerie"</span>
             </div>
             <h3><span class="wf-tag">H3</span>Site vitrine — Boulangerie</h3>
-            <p>Maquette de site vitrine présentant les horaires, la carte des pains et un plan d'accès (démonstration).</p>
-            <a href="../projets-desktop/ProjetsDesktop-copy-9b5610.html" class="wf-link">Voir le projet : Site vitrine Boulangerie</a>
+            <p>Page d'accueil et page produits pour une boulangerie fictive, avec horaires d'ouverture et formulaire simple.</p>
+            <a href="../projets-desktop/ProjetsDesktop-copy-9b5610.html#projet-1" class="wf-link">Voir le projet : Site vitrine Boulangerie</a>
           </article>
 
-          <article class="wf-card">
-            <div class="wf-img-box" style="height: 170px;" role="img" aria-label="Aperçu de l'application Liste de tâches">
+          <article class="wf-card" id="projet-2">
+            <div class="wf-img-box wf-img-project" role="img" aria-label="Aperçu de l'application Liste de tâches">
               <svg viewBox="0 0 300 170" preserveAspectRatio="none" aria-hidden="true">
                 <line x1="0" y1="0" x2="300" y2="170" />
                 <line x1="300" y1="0" x2="0" y2="170" />
@@ -346,12 +351,12 @@
               <span class="wf-img-label">alt="Aperçu de l'application Liste de tâches"</span>
             </div>
             <h3><span class="wf-tag">H3</span>Liste de tâches interactive</h3>
-            <p>Interface simple permettant d'ajouter, cocher et filtrer des tâches quotidiennes (démonstration).</p>
-            <a href="../projets-desktop/ProjetsDesktop-copy-9b5610.html" class="wf-link">Voir le projet : Liste de tâches interactive</a>
+            <p>Application de démonstration pour ajouter, cocher et supprimer des tâches quotidiennes.</p>
+            <a href="../projets-desktop/ProjetsDesktop-copy-9b5610.html#projet-2" class="wf-link">Voir le projet : Liste de tâches interactive</a>
           </article>
 
-          <article class="wf-card">
-            <div class="wf-img-box" style="height: 170px;" role="img" aria-label="Aperçu de la page d'accueil Association">
+          <article class="wf-card" id="projet-3">
+            <div class="wf-img-box wf-img-project" role="img" aria-label="Aperçu de la page d'accueil Association">
               <svg viewBox="0 0 300 170" preserveAspectRatio="none" aria-hidden="true">
                 <line x1="0" y1="0" x2="300" y2="170" />
                 <line x1="300" y1="0" x2="0" y2="170" />
@@ -360,8 +365,8 @@
               <span class="wf-img-label">alt="Aperçu de la page Association"</span>
             </div>
             <h3><span class="wf-tag">H3</span>Page d'accueil — Association</h3>
-            <p>Page de présentation d'une association locale avec agenda des événements et adhésion (démonstration).</p>
-            <a href="../projets-desktop/ProjetsDesktop-copy-9b5610.html" class="wf-link">Voir le projet : Page Association</a>
+            <p>Page principale d'une association culturelle fictive avec présentation des activités.</p>
+            <a href="../projets-desktop/ProjetsDesktop-copy-9b5610.html#projet-3" class="wf-link">Voir le projet : Page Association</a>
           </article>
         </div>
       </section>
@@ -370,28 +375,27 @@
       <section id="contact" class="wf-section" aria-labelledby="contact-title">
         <h2 id="contact-title"><span class="wf-tag">H2</span>Contact</h2>
         <p class="wf-req-note">Les champs marqués <span class="wf-req">*</span> sont obligatoires.</p>
-        <form class="wf-form" action="#" method="post" novalidate>
+        <p class="wf-req-note" id="form-static-note">Maquette statique : les états d’erreur et de confirmation sont illustrés ; aucune donnée n’est envoyée.</p>
+        <form class="wf-form" aria-label="Maquette statique du formulaire de contact">
           <div class="wf-field">
             <label for="nom">Nom <span class="wf-req">* (obligatoire)</span></label>
-            <input id="nom" name="nom" type="text" required aria-required="true" placeholder="Votre nom complet">
-            <span class="wf-error-hint">[Message d'erreur] Veuillez saisir votre nom complet.</span>
+            <input id="nom" name="name" type="text" required aria-required="true" minlength="2" autocomplete="name" placeholder="Votre nom complet" aria-describedby="nom-error">
+            <span class="wf-error-hint" id="nom-error">[Aperçu d’erreur] Indiquez votre nom.</span>
           </div>
           <div class="wf-field">
             <label for="email">E-mail <span class="wf-req">* (obligatoire)</span></label>
-            <input id="email" name="email" type="email" required aria-required="true" placeholder="exemple@domaine.com">
-            <span class="wf-error-hint">[Message d'erreur] Veuillez saisir une adresse e-mail valide (ex. nom@domaine.com).</span>
+            <input id="email" name="email" type="email" required aria-required="true" autocomplete="email" inputmode="email" placeholder="nom@exemple.com" aria-describedby="email-error">
+            <span class="wf-error-hint" id="email-error">[Aperçu d’erreur] Indiquez une adresse e-mail valide, par exemple nom@exemple.com.</span>
           </div>
           <div class="wf-field">
             <label for="message">Message <span class="wf-req">* (obligatoire)</span></label>
-            <textarea id="message" name="message" required aria-required="true" placeholder="Écrivez votre message ici..."></textarea>
-            <span class="wf-error-hint">[Message d'erreur] Veuillez rédiger votre message avant l'envoi.</span>
+            <textarea id="message" name="message" required aria-required="true" minlength="20" placeholder="Décrivez votre demande ou votre projet..." aria-describedby="message-error"></textarea>
+            <span class="wf-error-hint" id="message-error">[Aperçu d’erreur] Écrivez votre message.</span>
           </div>
           <div>
-            <button type="submit" class="wf-btn-primary">Envoyer</button>
+            <button type="submit" disabled class="wf-btn-primary" aria-label="Aperçu du bouton Envoyer le message" aria-describedby="form-static-note">Envoyer le message</button>
           </div>
-          <div class="wf-confirm-box" role="status">
-            <strong>[Zone de confirmation après envoi]</strong> Merci, votre message a bien été envoyé. Wilson Bienvenu SOGBOSSI vous répondra sous 48 h.
-          </div>
+          <div class="wf-confirm-box" role="note"><strong>[Aperçu de confirmation — démonstration]</strong> Merci ! Votre message est validé. Cette démo n’envoie aucun e-mail.</div>
         </form>
       </section>
     </main>

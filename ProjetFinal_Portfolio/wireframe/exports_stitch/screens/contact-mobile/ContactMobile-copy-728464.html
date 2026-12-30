@@ -18,15 +18,18 @@
       outline: 3px solid #171717;
       outline-offset: 2px;
     }
-    .wf-page { width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
+    .wf-page {
+      width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
     .wf-badge-bar {
+      flex-wrap: wrap;
+      gap: 8px;
       background-color: #f5f5f5; border-bottom: 1px solid #a3a3a3; padding: 6px 16px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #262626;
       display: flex; justify-content: space-between; align-items: center;
     }
     .wf-tag {
       display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px; font-weight: 700; color: #262626; background-color: #e5e5e5;
+      font-size: 16px; font-weight: 700; color: #262626; background-color: #e5e5e5;
       border: 1px solid #737373; padding: 1px 6px; margin-right: 6px; vertical-align: middle;
     }
     .wf-header { border-bottom: 2px solid #171717; background-color: #fafafa; }
@@ -80,7 +83,7 @@
     }
     .wf-field textarea { min-height: 110px; }
     .wf-error-hint {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #262626;
       background-color: #f5f5f5; border-left: 3px solid #171717; padding: 4px 8px;
     }
     .wf-confirm-box {
@@ -134,33 +137,34 @@
       <section id="formulaire-contact-m" class="wf-section wf-section-alt" aria-labelledby="contact-m-form">
         <h2 id="contact-m-form"><span class="wf-tag">H2</span>Formulaire de contact</h2>
         <p class="wf-req-note">Les champs marqués <span class="wf-req">*</span> sont obligatoires.</p>
-        <form class="wf-form" action="#" method="post" novalidate>
+        <p class="wf-req-note" id="form-static-note">Maquette statique : les états d’erreur et de confirmation sont illustrés ; aucune donnée n’est envoyée.</p>
+        <form class="wf-form" aria-label="Maquette statique du formulaire de contact">
           <div class="wf-field">
             <label for="nom-cm">Nom <span class="wf-req">* (obligatoire)</span></label>
-            <input id="nom-cm" name="nom" type="text" required aria-required="true" placeholder="Votre nom complet">
-            <span class="wf-error-hint">[Erreur] Veuillez saisir votre nom complet.</span>
+            <input id="nom-cm" name="name" type="text" required aria-required="true" minlength="2" autocomplete="name" placeholder="Votre nom complet" aria-describedby="nom-error">
+            <span class="wf-error-hint" id="nom-error">[Aperçu d’erreur] Indiquez votre nom.</span>
           </div>
           <div class="wf-field">
             <label for="email-cm">E-mail <span class="wf-req">* (obligatoire)</span></label>
-            <input id="email-cm" name="email" type="email" required aria-required="true" placeholder="exemple@domaine.com">
-            <span class="wf-error-hint">[Erreur] Veuillez saisir un e-mail valide.</span>
+            <input id="email-cm" name="email" type="email" required aria-required="true" autocomplete="email" inputmode="email" placeholder="nom@exemple.com" aria-describedby="email-error">
+            <span class="wf-error-hint" id="email-error">[Aperçu d’erreur] Indiquez une adresse e-mail valide, par exemple nom@exemple.com.</span>
           </div>
           <div class="wf-field">
             <label for="message-cm">Message <span class="wf-req">* (obligatoire)</span></label>
-            <textarea id="message-cm" name="message" required aria-required="true" placeholder="Décrivez votre demande..."></textarea>
-            <span class="wf-error-hint">[Erreur] Veuillez rédiger votre message.</span>
+            <textarea id="message-cm" name="message" required aria-required="true" minlength="20" placeholder="Décrivez votre demande ou votre projet..." aria-describedby="message-error"></textarea>
+            <span class="wf-error-hint" id="message-error">[Aperçu d’erreur] Écrivez votre message.</span>
           </div>
-          <button type="submit" class="wf-btn-primary">Envoyer</button>
-          <div class="wf-confirm-box" role="status">
-            <strong>[Confirmation après envoi]</strong> Merci, votre message a bien été envoyé.
-          </div>
+          <button type="submit" disabled class="wf-btn-primary" aria-label="Aperçu du bouton Envoyer le message" aria-describedby="form-static-note">Envoyer le message</button>
+          <div class="wf-confirm-box" role="note"><strong>[Aperçu de confirmation — démonstration]</strong> Merci ! Votre message est validé. Cette démo n’envoie aucun e-mail.</div>
         </form>
 
         <aside class="wf-card">
-          <h3><span class="wf-tag">H3</span>Coordonnées de démonstration</h3>
+          <h3><span class="wf-tag">H3</span>Coordonnées</h3>
           <p><strong>Nom :</strong> Wilson Bienvenu SOGBOSSI</p>
+            <p><strong>Localisation :</strong> Cotonou, Bénin</p>
+            <p><strong>E-mail :</strong> <a href="mailto:wilsonbienvenussi@gmail.com">wilsonbienvenussi@gmail.com</a></p>
           <p><strong>Statut :</strong> Développeur web débutant</p>
-          <p><strong>Disponibilité :</strong> Ouvert aux échanges</p>
+          <p><strong>Disponibilité :</strong> Ouvert aux échanges et projets juniors</p>
         </aside>
       </section>
     </main>

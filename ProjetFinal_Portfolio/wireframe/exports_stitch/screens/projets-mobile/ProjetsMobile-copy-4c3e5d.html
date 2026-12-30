@@ -15,15 +15,18 @@
       min-height: 100vh;
     }
     a:focus-visible, button:focus-visible { outline: 3px solid #171717; outline-offset: 2px; }
-    .wf-page { width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
+    .wf-page {
+      width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
     .wf-badge-bar {
+      flex-wrap: wrap;
+      gap: 8px;
       background-color: #f5f5f5; border-bottom: 1px solid #a3a3a3; padding: 6px 16px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #262626;
       display: flex; justify-content: space-between; align-items: center;
     }
     .wf-tag {
       display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px; font-weight: 700; color: #262626; background-color: #e5e5e5;
+      font-size: 16px; font-weight: 700; color: #262626; background-color: #e5e5e5;
       border: 1px solid #737373; padding: 1px 6px; margin-right: 6px; vertical-align: middle;
     }
     .wf-header { border-bottom: 2px solid #171717; background-color: #fafafa; }
@@ -70,15 +73,16 @@
       position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
       gap: 6px; padding: 10px; overflow: hidden;
     }
+    .wf-img-project { height: 150px; }
     .wf-img-box svg { position: absolute; inset: 0; width: 100%; height: 100%; stroke: #a3a3a3; stroke-width: 1; }
     .wf-img-label {
       position: relative; z-index: 1; background-color: #ffffff; border: 1px solid #525252;
-      padding: 4px 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #171717; text-align: center;
+      padding: 4px 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #171717; text-align: center;
     }
     .wf-stack { display: flex; flex-direction: column; gap: 16px; }
     .wf-card { background-color: #ffffff; border: 1px solid #525252; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
     .wf-meta {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #262626;
       background-color: #f5f5f5; border: 1px solid #a3a3a3; padding: 4px 8px;
     }
     .wf-link {
@@ -132,7 +136,7 @@
         <h2 id="projets-m-list"><span class="wf-tag">H2</span>Projets de démonstration</h2>
         <div class="wf-stack">
           <article class="wf-card" id="p1">
-            <div class="wf-img-box" style="height: 150px;" role="img" aria-label="Aperçu du site vitrine Boulangerie">
+            <div class="wf-img-box wf-img-project" role="img" aria-label="Aperçu du site vitrine Boulangerie">
               <svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
                 <line x1="0" y1="0" x2="320" y2="150" />
                 <line x1="320" y1="0" x2="0" y2="150" />
@@ -142,12 +146,12 @@
             </div>
             <h3><span class="wf-tag">H3</span>Site vitrine — Boulangerie</h3>
             <div class="wf-meta">Rôle : Intégration HTML / CSS</div>
-            <p>Page d'accueil et page produits pour une boulangerie fictive avec horaires et formulaire simple.</p>
-            <a href="#p1" class="wf-link">Consulter le projet : Site vitrine Boulangerie</a>
+            <p>Page d'accueil et page produits pour une boulangerie fictive, avec horaires d'ouverture et formulaire simple.</p>
+            <a href="../accueil-mobile/AccueilMobile-copy-223a66.html#p1" class="wf-link">Consulter le projet : Site vitrine Boulangerie</a>
           </article>
 
           <article class="wf-card" id="p2">
-            <div class="wf-img-box" style="height: 150px;" role="img" aria-label="Aperçu de l'application Liste de tâches">
+            <div class="wf-img-box wf-img-project" role="img" aria-label="Aperçu de l'application Liste de tâches">
               <svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
                 <line x1="0" y1="0" x2="320" y2="150" />
                 <line x1="320" y1="0" x2="0" y2="150" />
@@ -158,11 +162,11 @@
             <h3><span class="wf-tag">H3</span>Liste de tâches interactive</h3>
             <div class="wf-meta">Rôle : HTML / CSS / JavaScript</div>
             <p>Application de démonstration pour ajouter, cocher et supprimer des tâches quotidiennes.</p>
-            <a href="#p2" class="wf-link">Consulter le projet : Liste de tâches interactive</a>
+            <a href="../accueil-mobile/AccueilMobile-copy-223a66.html#p2" class="wf-link">Consulter le projet : Liste de tâches interactive</a>
           </article>
 
           <article class="wf-card" id="p3">
-            <div class="wf-img-box" style="height: 150px;" role="img" aria-label="Aperçu de la page Association">
+            <div class="wf-img-box wf-img-project" role="img" aria-label="Aperçu de la page Association">
               <svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
                 <line x1="0" y1="0" x2="320" y2="150" />
                 <line x1="320" y1="0" x2="0" y2="150" />
@@ -173,7 +177,30 @@
             <h3><span class="wf-tag">H3</span>Page d'accueil — Association</h3>
             <div class="wf-meta">Rôle : Wireframe &amp; Intégration</div>
             <p>Page principale d'une association culturelle fictive avec présentation des activités.</p>
-            <a href="#p3" class="wf-link">Consulter le projet : Page Association</a>
+            <a href="../accueil-mobile/AccueilMobile-copy-223a66.html#p3" class="wf-link">Consulter le projet : Page Association</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section Compétences mobilisées -->
+      <section id="competences-projets-m" class="wf-section" aria-labelledby="projets-m-skills-title">
+        <h2 id="projets-m-skills-title"><span class="wf-tag">H2</span>Compétences mobilisées</h2>
+        <div class="wf-stack">
+          <article class="wf-card">
+            <h3><span class="wf-tag">H3</span>HTML5 Sémantique</h3>
+            <p>Structuration des sections, formulaires et liens explicites.</p>
+          </article>
+          <article class="wf-card">
+            <h3><span class="wf-tag">H3</span>CSS Grid &amp; Flexbox</h3>
+            <p>Alignement des cartes projets en une colonne sur mobile.</p>
+          </article>
+          <article class="wf-card">
+            <h3><span class="wf-tag">H3</span>JavaScript (DOM)</h3>
+            <p>Gestion des événements utilisateur et mise à jour dynamique de listes.</p>
+          </article>
+          <article class="wf-card">
+            <h3><span class="wf-tag">H3</span>Accessibilité &amp; Éco-conception</h3>
+            <p>Libellés clairs, textes alternatifs, navigation clavier et ressources légères.</p>
           </article>
         </div>
       </section>
