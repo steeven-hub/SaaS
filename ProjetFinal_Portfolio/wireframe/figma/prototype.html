@@ -50,6 +50,13 @@
       .hero,.cards { grid-template-columns:1fr; }
     }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+    .hero-meta, .value-list { display:grid; gap:8px; padding:0; list-style:none; }
+    .hero-meta li { display:inline-block; margin:4px 6px 0 0; padding:4px 8px; border:1px solid var(--line); }
+    .field-hint { color:var(--muted); font-size:16px; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1.4fr; gap:24px; align-items:start; }
+    .contact-details { padding:18px; border:1px solid var(--line); border-radius:12px; background:#fff; }
+    @media(max-width:700px) { .contact-grid { grid-template-columns:1fr; } }
   </style>
 </head>
 <body>
@@ -73,66 +80,85 @@
     <section class="hero" id="accueil">
       <div>
         <p>PROTOTYPE LOW-FIDELITY V2</p>
-        <h1>Wilson Bienvenu SOGBOSSI</h1>
-        <p>Développeur web débutant</p>
-        <p>Je conçois et intègre des pages web simples, accessibles et éco-conçues en HTML, CSS et JavaScript.</p>
-        <a class="cta" href="#projets">Voir mes projets</a>
+        <p>Développement web · Cotonou, Bénin</p>
+        <h1>Des sites web clairs, utiles et accessibles.</h1>
+        <p>Bonjour, je suis Wilson Bienvenu SOGBOSSI. Je transforme des idées en interfaces simples, responsives et soignées, avec le HTML, le CSS et le JavaScript.</p>
+        <a class="cta" href="#projets">Voir mes projets <span aria-hidden="true">→</span></a>
         <a class="cta" href="#contact">Me contacter</a>
+        <ul class="hero-meta"><li>HTML sémantique</li><li>CSS responsive</li><li>JavaScript</li></ul>
       </div>
-      <div class="block" role="img" aria-label="Portrait de Wilson Bienvenu SOGBOSSI">IMAGE LÉGÈRE<br>alt="Portrait de Wilson Bienvenu SOGBOSSI"</div>
+      <div class="block" role="img" aria-label="Wilson Bienvenu SOGBOSSI assis près d’une fenêtre">PHOTO · PORTRAIT<br>Illustration du profil</div>
     </section>
     <section id="apropos">
-      <h2>À propos</h2>
-      <p>Je m’appelle Wilson Bienvenu SOGBOSSI. Je débute dans le développement web avec l’envie de construire des sites simples, lisibles et adaptés à tous les écrans.</p>
-      <p>Je structure d’abord l’information en wireframe low-fidelity pour valider la hiérarchie et la navigation.</p>
+      <p>À propos</p>
+      <h2>Apprendre, construire, améliorer.</h2>
+      <p>Je m’intéresse au développement web parce qu’il permet de résoudre des problèmes concrets avec des outils accessibles à tous. J’aime transformer une idée en une interface lisible et agréable à utiliser.</p>
+      <p>Ce portfolio rassemble mes apprentissages et mes projets de démonstration. Je soigne particulièrement la structure, le responsive et l’accessibilité.</p>
+      <ul class="value-list">
+        <li>Des interfaces pensées pour l’utilisateur</li>
+        <li>Du code lisible et maintenable</li>
+        <li>Une démarche d’écoconception</li>
+      </ul>
+      <a href="#competences">Découvrir mon parcours et mes compétences</a>
     </section>
     <section id="competences">
-      <h2>Compétences</h2>
+      <p>Compétences</p>
+      <h2>Les outils de mon quotidien</h2>
+      <p>Une base technique solide pour créer des pages rapides, robustes et utilisables sur tous les écrans.</p>
       <div class="cards">
-        <article class="card"><h3>HTML5 &amp; Sémantique</h3><p>Structuration logique des contenus, balises accessibles et hiérarchie H1/H2/H3.</p></article>
-        <article class="card"><h3>CSS3 &amp; Mise en page</h3><p>Grilles Flexbox et CSS Grid, espacements réguliers sans surcharge visuelle.</p></article>
-        <article class="card"><h3>JavaScript (Bases)</h3><p>Interactions simples côté client, validation de formulaires et gestion du DOM.</p></article>
-        <article class="card"><h3>Accessibilité &amp; Éco-conception</h3><p>Contrastes lisibles, focus visible, polices système et images légères.</p></article>
+        <article class="card"><span class="skill-number" aria-hidden="true">01</span><h3>HTML5 &amp; Sémantique</h3><p>Structuration logique des contenus, balises accessibles et hiérarchie H1/H2/H3.</p></article>
+        <article class="card"><span class="skill-number" aria-hidden="true">02</span><h3>CSS3 &amp; Mise en page</h3><p>Grilles Flexbox et CSS Grid, espacements réguliers et adaptation aux écrans.</p></article>
+        <article class="card"><span class="skill-number" aria-hidden="true">03</span><h3>JavaScript (Bases)</h3><p>Interactions simples côté client, validation de formulaires et gestion du DOM.</p></article>
+        <article class="card"><span class="skill-number" aria-hidden="true">04</span><h3>Accessibilité &amp; Éco-conception</h3><p>Contrastes lisibles, focus visible, polices système et ressources locales légères.</p></article>
       </div>
     </section>
     <section id="projets">
-      <h2>Projets de démonstration</h2>
-      <p>Trois projets pour pratiquer HTML, CSS et les bases de JavaScript.</p>
+      <p>Projets</p>
+      <h2>Des idées devenues interfaces</h2>
+      <p>Trois projets de démonstration pour pratiquer HTML, CSS, JavaScript et la conception de wireframes.</p>
       <div class="filters" role="group" aria-label="Filtrer les projets">
         <button type="button" data-filter="all" aria-pressed="true">Tous</button>
-        <button type="button" data-filter="html" aria-pressed="false">HTML / CSS</button>
+        <button type="button" data-filter="web" aria-pressed="false">HTML &amp; CSS</button>
         <button type="button" data-filter="js" aria-pressed="false">JavaScript</button>
+        <button type="button" data-filter="design" aria-pressed="false">Wireframe</button>
       </div>
-      <p class="status" data-filter-status role="status">3 projets affichés.</p>
+      <p class="status" data-filter-status role="status" aria-live="polite">3 projets affichés.</p>
       <div class="cards">
-        <article class="card" id="projet-boulangerie" data-category="html"><div class="visual" role="img" aria-label="Aperçu du site vitrine Boulangerie"></div><h3>Site vitrine — Boulangerie</h3><p>Page d’accueil et page produits pour une boulangerie fictive, avec horaires d’ouverture et formulaire simple.</p></article>
-        <article class="card" id="projet-taches" data-category="js"><div class="visual" role="img" aria-label="Aperçu de l’application Liste de tâches"></div><h3>Liste de tâches interactive</h3><p>Application de démonstration pour ajouter, cocher et supprimer des tâches quotidiennes.</p></article>
-        <article class="card" id="projet-association" data-category="html"><div class="visual" role="img" aria-label="Aperçu de la page Association"></div><h3>Page d’accueil — Association</h3><p>Page principale d’une association culturelle fictive avec présentation des activités.</p></article>
+        <article class="card" id="projet-boulangerie" data-category="web design"><div class="visual" role="img" aria-label="Pains et viennoiseries exposés dans une boulangerie">PHOTO · BOULANGERIE</div><p>Site vitrine · HTML / CSS</p><h3>Boulangerie</h3><p>Une page d’accueil et une carte des produits pour une boulangerie fictive, avec horaires et formulaire simple.</p></article>
+        <article class="card" id="projet-taches" data-category="web js"><div class="visual" role="img" aria-label="Carnet avec une liste de tâches, un ordinateur et une tasse de café">PHOTO · LISTE DE TÂCHES</div><p>Application · JavaScript</p><h3>Liste de tâches</h3><p>Une interface de démonstration pour ajouter, cocher, filtrer et supprimer des tâches quotidiennes.</p></article>
+        <article class="card" id="projet-association" data-category="web design"><div class="visual" role="img" aria-label="Groupe de personnes réunies autour d’une table dans une bibliothèque">PHOTO · ASSOCIATION</div><p>Page d’accueil · Wireframe</p><h3>Association</h3><p>La présentation d’une association culturelle fictive avec ses activités, son agenda et son adhésion.</p></article>
       </div>
+      <p class="note">Les projets sont des démonstrations fictives. Les photos fournies illustrent leurs thèmes sans représenter des captures d’écran des interfaces.</p>
     </section>
     <section id="contact">
-      <h2>Contact</h2>
-      <address>
-        <p>Cotonou, Bénin</p>
-        <p><a href="mailto:wilsonbienvenussi@gmail.com">wilsonbienvenussi@gmail.com</a></p>
-      </address>
-      <p class="note">Les champs marqués <span aria-hidden="true">*</span> sont obligatoires. Cette démo n’envoie aucune donnée.</p>
-      <form data-proto-form novalidate>
-        <label for="proto-name">Nom <span aria-hidden="true">*</span> (obligatoire)</label>
-        <input id="proto-name" name="name" type="text" required minlength="2" autocomplete="name" placeholder="Votre nom complet" aria-describedby="proto-name-error">
-        <p class="error" id="proto-name-error" data-proto-error="name"></p>
-        <label for="proto-email">E-mail <span aria-hidden="true">*</span> (obligatoire)</label>
-        <input id="proto-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="nom@exemple.com" aria-describedby="proto-email-error">
-        <p class="error" id="proto-email-error" data-proto-error="email"></p>
-        <label for="proto-message">Message <span aria-hidden="true">*</span> (obligatoire)</label>
-        <textarea id="proto-message" name="message" required minlength="20" placeholder="Décrivez votre demande ou votre projet..." aria-describedby="proto-message-error"></textarea>
-        <p class="error" id="proto-message-error" data-proto-error="message"></p>
-        <button class="cta" type="submit">Envoyer le message</button>
-        <p class="status" data-proto-status role="status" aria-live="polite"></p>
-      </form>
+      <p>Contact</p>
+      <h2>Travaillons ensemble</h2>
+      <div class="contact-grid">
+        <div class="contact-details">
+          <p>Une question, une idée de projet ou une opportunité ? Écrivez-moi via ce formulaire de démonstration.</p>
+          <address><p>Cotonou, Bénin</p><p><a href="mailto:wilsonbienvenussi@gmail.com">wilsonbienvenussi@gmail.com</a></p></address>
+        </div>
+        <form data-proto-form novalidate>
+          <label for="proto-name">Nom <span aria-hidden="true">*</span> (obligatoire)</label>
+          <input id="proto-name" name="name" type="text" required aria-required="true" minlength="2" autocomplete="name" placeholder="Votre nom complet" aria-describedby="proto-name-hint proto-name-error">
+          <p class="field-hint" id="proto-name-hint">Au moins 2 caractères.</p>
+          <p class="error" id="proto-name-error" data-proto-error="name"></p>
+          <label for="proto-email">Adresse e-mail <span aria-hidden="true">*</span> (obligatoire)</label>
+          <input id="proto-email" name="email" type="email" required aria-required="true" autocomplete="email" inputmode="email" placeholder="nom@exemple.com" aria-describedby="proto-email-hint proto-email-error">
+          <p class="field-hint" id="proto-email-hint">Par exemple : nom@exemple.com.</p>
+          <p class="error" id="proto-email-error" data-proto-error="email"></p>
+          <label for="proto-message">Message <span aria-hidden="true">*</span> (obligatoire)</label>
+          <textarea id="proto-message" name="message" required aria-required="true" minlength="20" placeholder="Décrivez votre demande ou votre projet..." aria-describedby="proto-message-hint proto-message-error"></textarea>
+          <p class="field-hint" id="proto-message-hint">Décrivez votre besoin en 20 caractères minimum.</p>
+          <p class="error" id="proto-message-error" data-proto-error="message"></p>
+          <button class="cta" type="submit">Envoyer le message</button>
+          <p class="status" data-proto-status role="status" aria-live="polite"></p>
+          <p class="note">Formulaire front-end uniquement : aucune donnée n’est transmise à un serveur.</p>
+        </form>
+      </div>
     </section>
   </main>
-  <footer class="wrap">Prototype de conception · Wilson Bienvenu SOGBOSSI · Wireframe Low-Fidelity v2 · menu, ancres, filtres, erreurs, confirmation et retour en haut.</footer>
+  <footer class="wrap">© 2026 Wilson Bienvenu SOGBOSSI · Projet pédagogique · Prototype low-fidelity v2</footer>
   <button class="top" type="button" data-top aria-label="Revenir en haut" hidden>↑</button>
   <script>
     (() => {
@@ -159,7 +185,7 @@
         let count = 0;
         buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
         cards.forEach(card => {
-          const show = filter === 'all' || card.dataset.category === filter;
+          const show = filter === 'all' || card.dataset.category.split(/\s+/).includes(filter);
           card.hidden = !show;
           if (show) count += 1;
         });

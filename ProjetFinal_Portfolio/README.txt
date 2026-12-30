@@ -31,8 +31,8 @@ ProjetFinal_Portfolio/
       screens/                      Huit HTML v2 desktop + mobile
       assets/wireframes.css         Styles communs des maquettes
       assets/wireframes.js          Menu mobile et validation des maquettes
-      wireframe-desktop.svg         Archive low-fidelity v1
-      wireframe-mobile.svg          Archive low-fidelity v1
+      wireframe-desktop.svg         Synthèse low-fidelity v2 alignée
+      wireframe-mobile.svg          Synthèse low-fidelity v2 alignée
       README.txt                    Guide des exports
     figma/
       prototype.html                Prototype interactif local autonome
@@ -65,9 +65,15 @@ Les exports conservent leur CSS de maquette et utilisent aussi :
 - wireframe/exports_stitch/assets/wireframes.css ;
 - wireframe/exports_stitch/assets/wireframes.js.
 
-Le script local gère le menu mobile et la validation des quatre formulaires de maquette.
-Les formulaires restent des démonstrations sans envoi réseau. Pour conserver les liens des
-images, ouvrir les pages depuis l’arborescence complète ProjetFinal_Portfolio/.
+Le script local gère le menu mobile, la validation des quatre formulaires de maquette,
+les filtres des projets, l’année et le retour en haut. Les formulaires restent des
+démonstrations sans envoi réseau. Pour conserver les liens des images, ouvrir les pages depuis
+l’arborescence complète ProjetFinal_Portfolio/.
+
+Les textes visibles du main des huit exports reprennent ceux du site final. Les ancres
+historiques des exports sont conservées ; des alias permettent aussi d’utiliser les ancres
+du site final. Le prototype HTML, les deux SVG de synthèse et le prompt v2 sont alignés sur
+le même contenu. Le prototype conserve ses emplacements low-fidelity et ses six interactions.
 
 IMAGES FOURNIES ET OPTIMISATION
 -------------------------------
@@ -102,14 +108,14 @@ RAPPORT QUALITÉ
 ===============
 1) STRUCTURE SÉMANTIQUE
    header, nav, main, section et footer sont utilisés ; chaque page a un lien d’évitement
-   vers #contenu sur le site principal et un H1 sur les douze documents HTML.
+   vers #contenu sur le site principal et un H1 sur les treize documents HTML analysés.
 
 2) HIÉRARCHIE ET navigation
    Les titres H1/H2/H3 sont hiérarchisés. Les liens entre pages, les ancres, les ressources
    CSS/JS/JPG et les références ARIA ont été contrôlés statiquement.
 
 3) IMAGES ET ALTERNATIVES
-   Les 24 images des douze documents ont un alt non vide et des dimensions. Les alternatives
+   Les 24 images des douze documents site+exports ont un alt non vide et des dimensions. Les alternatives
    décrivent les photographies sans présenter les photos comme des captures de projets.
 
 4) FORMULAIRES ET FEEDBACK
@@ -133,8 +139,8 @@ RAPPORT QUALITÉ
 
 8) ROBUSTESSE JavaScript
    site/js/app.js et wireframes.js passent node --check. Les interactions sont couvertes par
-   46 contrôles DOM jsdom : menu, Échap/focus, filtres, erreurs, e-mail, confirmation,
-   réinitialisation et retour en haut.
+   154 contrôles DOM jsdom : menu, Échap/focus, filtres, erreurs, e-mail, confirmation,
+   réinitialisation et retour en haut sur le site, les huit exports et le prototype.
 
 9) ÉCO-CONCEPTION ET MOTION
    Les ressources sont locales, les images sont compressées et prefers-reduced-motion est
@@ -142,12 +148,16 @@ RAPPORT QUALITÉ
 
 CONTRÔLES TECHNIQUES EFFECTUÉS
 ------------------------------
-- 12 documents HTML analysés : 4 pages du site + 8 exports v2.
-- 24 images avec dimensions et alternatives ; 6 formulaires présents.
+- 13 documents HTML analysés : 4 pages du site + 8 exports v2 + 1 prototype.
+- 24 images avec dimensions et alternatives sur le site+exports ; 6 formulaires site+exports,
+  plus le formulaire du prototype.
 - Audit statique : liens, ressources, ancres, IDs, labels, ARIA, H1 et alt sans erreur.
-- 46 contrôles DOM jsdom réussis sur le site et les huit exports.
-- Syntaxe Node validée pour les deux scripts JavaScript ; git diff --check sans erreur.
-- 12 ressources du site et 14 pages/ressources des maquettes testées en HTTP 200.
+- 154 contrôles DOM jsdom réussis sur le site, les huit exports et le prototype.
+- Syntaxe Node validée pour les scripts JavaScript ; git diff --check sans erreur.
+- 30 fichiers du portfolio testés en HTTP 200 avec un contenu non vide via le serveur local.
+- Les textes visibles du main des quatre pages du site ont été comparés aux huit exports :
+  aucun texte manquant, y compris les compétences et les descriptions des projets.
+- Les deux SVG de synthèse sont des documents XML valides et reprennent le contenu v2 aligné.
 - jsdom ne valide pas le rendu visuel réel : un contrôle dans un navigateur aux largeurs
   360 px, 768 px et desktop reste recommandé avant la remise.
 

@@ -9,16 +9,19 @@ mobile et la validation des formulaires de démonstration.
 | --- | --- | --- | --- | --- |
 | 1 | Menu mobile | Bouton `Menu`, `aria-expanded="false"` | Menu déployé, bouton à `true`, libellé « Fermer le menu » | Bouton + navigation `#proto-nav` |
 | 2 | Navigation par ancres | Menu et CTA vers les sections | Défilement vers `#apropos`, `#competences`, `#projets`, `#contact` | Liens `href="#..."` |
-| 3 | Filtres des projets | Trois cartes visibles | Filtres Tous, HTML / CSS ou JavaScript + compteur | Boutons `data-filter` |
+| 3 | Filtres des projets | Trois cartes visibles | Filtres Tous, HTML & CSS, JavaScript ou Wireframe + compteur | Boutons `data-filter` et catégories multiples `data-category` |
 | 4 | Erreurs du formulaire | Champs vides ou invalides | Messages sous chaque champ + focus sur le premier champ invalide | `data-proto-error` |
 | 5 | Confirmation de contact | Formulaire valide | « Merci ! Votre message est validé. Cette démo n’envoie aucun e-mail. » | `data-proto-status` |
 | 6 | Retour en haut | Bouton masqué en haut de page | Bouton visible après défilement | Bouton `data-top` |
 
 ## Contenu et validation harmonisés
 
-Le prototype reprend les trois projets des exports v2 : Site vitrine — Boulangerie,
-Liste de tâches interactive et Page d’accueil — Association. Les compétences comprennent
-aussi Accessibilité & Éco-conception.
+Le prototype reprend le contenu du site final : hero « Des sites web clairs, utiles et
+accessibles. », sections « Apprendre, construire, améliorer. », « Les outils de mon quotidien »
+et « Des idées devenues interfaces ». Les trois cartes sont Boulangerie, Liste de tâches et
+Association, avec les descriptions de l’Accueil du site final. Les compétences comprennent
+aussi Accessibilité & Éco-conception. Les emplacements photos restent des illustrations
+low-fidelity et ne sont pas présentés comme des captures d’interface.
 
 Le formulaire utilise les mêmes règles que la démo du site final : nom de 2 caractères
 minimum, adresse e-mail valide et message de 20 caractères minimum. Les labels indiquent

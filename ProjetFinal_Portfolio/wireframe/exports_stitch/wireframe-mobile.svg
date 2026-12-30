@@ -1,49 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1100" viewBox="0 0 390 1100" role="img" aria-labelledby="title desc">
-  <title id="title">Wireframe mobile du portfolio</title>
-  <desc id="desc">Maquette low-fidelity mobile avec menu, hero, sections empilées et formulaire.</desc>
-  <rect width="390" height="1100" fill="#f4f5f2"/>
-  <g font-family="Arial, sans-serif" fill="#17232d">
-    <text x="20" y="24" font-size="14" font-weight="bold">MOBILE · 390 px · Wireframe v1</text>
-    <rect x="20" y="40" width="350" height="64" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
-    <rect x="34" y="56" width="34" height="28" rx="5" fill="#d6ded8" stroke="#52616b"/>
-    <text x="80" y="76" font-size="15" font-weight="bold">LOGO / NOM</text>
-    <rect x="320" y="54" width="36" height="34" rx="5" fill="#eaf0eb" stroke="#52616b"/>
-    <text x="329" y="76" font-size="18">≡</text>
-    <rect x="20" y="124" width="350" height="240" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
-    <text x="36" y="150" font-size="12" font-weight="bold">HERO / H1 + CTA</text>
-    <text x="36" y="180" font-size="21" font-weight="bold">H1 · Titre principal</text>
-    <rect x="36" y="198" width="280" height="10" rx="5" fill="#d6ded8"/>
-    <rect x="36" y="218" width="250" height="10" rx="5" fill="#d6ded8"/>
-    <rect x="36" y="248" width="130" height="38" rx="6" fill="#dcefe8" stroke="#0b6b5b" stroke-width="2"/>
-    <text x="52" y="272" font-size="12">CTA 1</text>
-    <rect x="178" y="248" width="130" height="38" rx="6" fill="#fff" stroke="#52616b" stroke-width="2"/>
-    <text x="194" y="272" font-size="12">CTA 2</text>
-    <rect x="36" y="306" width="318" height="36" rx="6" fill="#eaf0eb" stroke="#a7b5ad" stroke-dasharray="6 4"/>
-    <text x="126" y="329" font-size="12">IMAGE LÉGÈRE</text>
-    <rect x="20" y="384" width="350" height="140" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
-    <text x="36" y="412" font-size="13" font-weight="bold">H2 · À PROPOS</text>
-    <rect x="36" y="432" width="310" height="10" rx="5" fill="#d6ded8"/>
-    <rect x="36" y="454" width="280" height="10" rx="5" fill="#d6ded8"/>
-    <rect x="36" y="476" width="300" height="10" rx="5" fill="#d6ded8"/>
-    <rect x="20" y="544" width="350" height="160" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
-    <text x="36" y="572" font-size="13" font-weight="bold">H2 · COMPÉTENCES</text>
-    <rect x="36" y="592" width="96" height="86" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
-    <rect x="147" y="592" width="96" height="86" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
-    <rect x="258" y="592" width="96" height="86" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
-    <text x="48" y="640" font-size="11">H3 · HTML</text>
-    <text x="159" y="640" font-size="11">H3 · CSS</text>
-    <text x="270" y="640" font-size="11">H3 · JS</text>
-    <rect x="20" y="724" width="350" height="190" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
-    <text x="36" y="752" font-size="13" font-weight="bold">H2 · PROJETS</text>
-    <rect x="36" y="772" width="318" height="54" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
-    <text x="52" y="804" font-size="12">CARTE 1 · image + H3 + lien</text>
-    <rect x="36" y="836" width="318" height="54" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
-    <text x="52" y="868" font-size="12">CARTE 2 · image + H3 + lien</text>
-    <rect x="20" y="934" width="350" height="136" rx="8" fill="#eaf0eb" stroke="#52616b" stroke-width="2"/>
-    <text x="36" y="960" font-size="13" font-weight="bold">H2 · CONTACT / FORMULAIRE</text>
-    <rect x="36" y="978" width="150" height="28" rx="4" fill="#fff" stroke="#52616b"/>
-    <rect x="198" y="978" width="156" height="28" rx="4" fill="#fff" stroke="#52616b"/>
-    <rect x="36" y="1016" width="318" height="28" rx="4" fill="#fff" stroke="#52616b"/>
-    <text x="36" y="1094" font-size="12">FOOTER · menu mobile accessible au clavier</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="2600" viewBox="0 0 390 2600" role="img" aria-labelledby="title desc">
+<title id="title">Wireframe mobile v2 aligné sur le site final</title>
+<desc id="desc">Synthèse low-fidelity mobile du portfolio de Wilson Bienvenu SOGBOSSI. Les photographies sont des illustrations et non des captures d’écran. Les textes complets sont dans les huit exports HTML.</desc>
+<rect width="390" height="2600" fill="#f4f5f2"/>
+<g font-family="Arial, sans-serif">
+<text x="20" y="24" font-size="16" font-weight="bold" fill="#17232d">MOBILE · 390 px · Wireframe v2</text>
+<rect x="20" y="40" width="350" height="64" rx="8" fill="#ffffff" stroke="#a7b5ad" stroke-width="2"/><text x="34" y="78" font-size="16" font-weight="bold" fill="#17232d">WBS / Wilson Bienvenu SOGBOSSI</text><text x="300" y="78" font-size="16" font-weight="bold" fill="#17232d">Menu</text>
+<rect x="20" y="124" width="350" height="400" rx="8" fill="#ffffff" stroke="#a7b5ad" stroke-width="2"/>
+<text x="36" y="154" font-size="16" font-weight="bold" fill="#17232d">Développement web · Cotonou, Bénin</text>
+<text x="36" y="190" font-size="24" font-weight="bold" fill="#17232d">Des sites web clairs,</text><text x="36" y="222" font-size="24" font-weight="bold" fill="#17232d">utiles et accessibles.</text>
+<text x="36" y="268" font-size="16" font-weight="normal" fill="#17232d">Bonjour, je suis Wilson Bienvenu</text><text x="36" y="289" font-size="16" font-weight="normal" fill="#17232d">SOGBOSSI. Je transforme des idées en</text><text x="36" y="310" font-size="16" font-weight="normal" fill="#17232d">interfaces simples, responsives et</text><text x="36" y="331" font-size="16" font-weight="normal" fill="#17232d">soignées.</text>
+<rect x="36" y="360" width="150" height="40" rx="8" fill="#eaf0eb" stroke="#0b6b5b" stroke-width="2"/>
+<text x="48" y="386" font-size="16" font-weight="bold" fill="#17232d">Voir mes projets →</text>
+<rect x="198" y="360" width="150" height="40" rx="8" fill="#ffffff" stroke="#a7b5ad" stroke-width="2"/>
+<text x="210" y="386" font-size="16" font-weight="normal" fill="#17232d">Me contacter</text>
+<rect x="36" y="420" width="318" height="80" rx="8" fill="#eaf0eb" stroke="#a7b5ad" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="126" y="468" font-size="16" font-weight="bold" fill="#17232d">PHOTO · PORTRAIT</text>
+<rect x="20" y="544" width="350" height="280" rx="8" fill="#ffffff" stroke="#a7b5ad" stroke-width="2"/>
+<text x="36" y="578" font-size="16" font-weight="bold" fill="#17232d">À propos</text>
+<text x="36" y="614" font-size="22" font-weight="bold" fill="#17232d">Apprendre, construire,</text><text x="36" y="643" font-size="22" font-weight="bold" fill="#17232d">améliorer.</text>
+<text x="36" y="654" font-size="16" font-weight="normal" fill="#17232d">Je m’intéresse au développement web</text><text x="36" y="675" font-size="16" font-weight="normal" fill="#17232d">pour créer des interfaces lisibles et</text><text x="36" y="696" font-size="16" font-weight="normal" fill="#17232d">accessibles. Ce portfolio rassemble</text><text x="36" y="717" font-size="16" font-weight="normal" fill="#17232d">mes apprentissages et mes projets.</text>
+<text x="36" y="790" font-size="16" font-weight="normal" fill="#17232d">Interfaces utiles · Code lisible</text>
+<text x="36" y="814" font-size="16" font-weight="normal" fill="#17232d">Éco-conception</text>
+<rect x="20" y="844" width="350" height="500" rx="8" fill="#ffffff" stroke="#a7b5ad" stroke-width="2"/>
+<text x="36" y="878" font-size="16" font-weight="bold" fill="#17232d">Compétences</text>
+<text x="36" y="914" font-size="22" font-weight="bold" fill="#17232d">Les outils de mon quotidien</text>
+<rect x="36" y="944" width="318" height="76" rx="8" fill="#eaf0eb" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="974" font-size="16" font-weight="bold" fill="#17232d">HTML5 &amp; Sémantique</text>
+<rect x="36" y="1038" width="318" height="76" rx="8" fill="#eaf0eb" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="1068" font-size="16" font-weight="bold" fill="#17232d">CSS3 &amp; Mise en page</text>
+<rect x="36" y="1132" width="318" height="76" rx="8" fill="#eaf0eb" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="1162" font-size="16" font-weight="bold" fill="#17232d">JavaScript (Bases)</text>
+<rect x="36" y="1226" width="318" height="76" rx="8" fill="#eaf0eb" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="1256" font-size="16" font-weight="bold" fill="#17232d">Accessibilité &amp; Éco-conception</text>
+<rect x="20" y="1364" width="350" height="660" rx="8" fill="#ffffff" stroke="#a7b5ad" stroke-width="2"/>
+<text x="36" y="1398" font-size="16" font-weight="bold" fill="#17232d">Projets</text>
+<text x="36" y="1434" font-size="22" font-weight="bold" fill="#17232d">Des idées devenues interfaces</text>
+<text x="36" y="1470" font-size="16" font-weight="normal" fill="#17232d">Trois projets de démonstration pour</text><text x="36" y="1491" font-size="16" font-weight="normal" fill="#17232d">pratiquer HTML, CSS, JavaScript et</text><text x="36" y="1512" font-size="16" font-weight="normal" fill="#17232d">les wireframes.</text>
+<rect x="36" y="1530" width="318" height="136" rx="8" fill="#eaf0eb" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="1558" font-size="16" font-weight="bold" fill="#52616b">PHOTO · ILLUSTRATION</text>
+<text x="50" y="1590" font-size="20" font-weight="bold" fill="#17232d">Boulangerie</text>
+<text x="50" y="1618" font-size="16" font-weight="normal" fill="#17232d">Site vitrine · HTML / CSS</text>
+<text x="50" y="1646" font-size="16" font-weight="normal" fill="#52616b">Projet fictif · pas une capture</text>
+<rect x="36" y="1684" width="318" height="136" rx="8" fill="#eaf0eb" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="1712" font-size="16" font-weight="bold" fill="#52616b">PHOTO · ILLUSTRATION</text>
+<text x="50" y="1744" font-size="20" font-weight="bold" fill="#17232d">Liste de tâches</text>
+<text x="50" y="1772" font-size="16" font-weight="normal" fill="#17232d">Application · JavaScript</text>
+<text x="50" y="1800" font-size="16" font-weight="normal" fill="#52616b">Projet fictif · pas une capture</text>
+<rect x="36" y="1838" width="318" height="136" rx="8" fill="#eaf0eb" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="1866" font-size="16" font-weight="bold" fill="#52616b">PHOTO · ILLUSTRATION</text>
+<text x="50" y="1898" font-size="20" font-weight="bold" fill="#17232d">Association</text>
+<text x="50" y="1926" font-size="16" font-weight="normal" fill="#17232d">Page d’accueil · Wireframe</text>
+<text x="50" y="1954" font-size="16" font-weight="normal" fill="#52616b">Projet fictif · pas une capture</text>
+<rect x="20" y="2044" width="350" height="450" rx="8" fill="#eaf0eb" stroke="#a7b5ad" stroke-width="2"/>
+<text x="36" y="2078" font-size="16" font-weight="bold" fill="#17232d">Contact</text>
+<text x="36" y="2114" font-size="22" font-weight="bold" fill="#17232d">Travaillons ensemble</text>
+<text x="36" y="2150" font-size="16" font-weight="normal" fill="#17232d">Une question, une idée de projet ou</text><text x="36" y="2171" font-size="16" font-weight="normal" fill="#17232d">une opportunité ?</text>
+<text x="36" y="2210" font-size="16" font-weight="normal" fill="#17232d">Cotonou, Bénin</text>
+<text x="36" y="2238" font-size="16" font-weight="normal" fill="#17232d">wilsonbienvenussi@gmail.com</text>
+<rect x="36" y="2270" width="318" height="40" rx="8" fill="#ffffff" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="2296" font-size="16" font-weight="normal" fill="#17232d">Nom *</text>
+<rect x="36" y="2326" width="318" height="40" rx="8" fill="#ffffff" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="2352" font-size="16" font-weight="normal" fill="#17232d">Adresse e-mail *</text>
+<rect x="36" y="2382" width="318" height="40" rx="8" fill="#ffffff" stroke="#a7b5ad" stroke-width="2"/>
+<text x="50" y="2408" font-size="16" font-weight="normal" fill="#17232d">Message *</text>
+<rect x="36" y="2440" width="318" height="40" rx="8" fill="#eaf0eb" stroke="#0b6b5b" stroke-width="2"/>
+<text x="118" y="2466" font-size="16" font-weight="bold" fill="#17232d">Envoyer le message</text>
+<text x="36" y="2510" font-size="16" font-weight="normal" fill="#17232d">Démo front-end : aucun envoi réseau.</text>
+<text x="20" y="2540" font-size="16" font-weight="normal" fill="#17232d">© 2026 Wilson Bienvenu SOGBOSSI</text>
+<text x="20" y="2564" font-size="16" font-weight="normal" fill="#17232d">Projet pédagogique · Prototype v2</text>
+<text x="20" y="2588" font-size="16" font-weight="normal" fill="#52616b">Menu · ancres · filtres · formulaire local</text>
+</g></svg>
