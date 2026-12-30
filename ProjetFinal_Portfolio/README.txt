@@ -21,7 +21,8 @@ ProjetFinal_Portfolio/
     exports_stitch/
       wireframe-desktop.svg         Wireframe low-fidelity desktop
       wireframe-mobile.svg          Wireframe low-fidelity mobile
-      README.txt                    Description des exports
+      screens/                      8 exports HTML Stitch v2 desktop + mobile
+      README.txt                    Description des exports et corrections
     figma/
       prototype.html                Prototype interactif local autonome
       interactions.md               6 interactions + navigation et instructions Figma
@@ -76,21 +77,21 @@ Le nom « Wilson Bienvenu SOGBOSSI », le monogramme « WBS » et l’adresse e-
 
 CONCEPTION : WIREFRAME ET PROTOTYPE
 -----------------------------------
-Les prompts v1 et v2 sont archivés dans wireframe/prompts/. Les exports SVG low-fidelity
-montrent la structure desktop (1200 px) et mobile (390 px), les sections, la hiérarchie
-H1/H2/H3, la navigation et les CTA.
+Les prompts v1 et v2 sont archivés dans wireframe/prompts/. Les huit exports HTML Stitch v2
+sont archivés dans wireframe/exports_stitch/screens/ : Accueil, Projets, À propos et Contact,
+en desktop 1200 px et mobile 390 px. Les SVG low-fidelity complètent ces références avec
+la structure des sections, la hiérarchie H1/H2/H3, la navigation et les CTA.
 
 Le prototype local wireframe/figma/prototype.html contient 6 interactions :
 menu mobile, ancres, filtres de projets, erreurs de formulaire, confirmation
 et retour en haut. La navigation entre les 4 pages est implémentée dans le site final.
 Le tableau détaillé se trouve dans wireframe/figma/interactions.md.
 
-LIMITATION FIGMA : le connecteur Figma disponible dans cet environnement permet de lire
-ou commenter un fichier existant, mais pas de créer un fichier Figma. Le prototype HTML
-local ne doit donc pas être présenté comme un lien Figma publié. Pour finaliser ce point,
-importer les SVG dans un fichier Figma, recréer les interactions du tableau fourni,
-y compris la navigation entre les pages, puis coller le lien du prototype dans ce README. C’est la seule étape de conception qui
-doit être faite manuellement dans Figma.
+PROTOTYPE FIGMA : le fichier « Portfolio — Wilson Bienvenu SOGBOSSI » a été finalisé
+manuellement. Lien fourni :
+https://www.figma.com/design/m2X0rb8Bhk85rOidbM8l2y/Portfolio-%E2%80%94-Wilson-Bienvenu-SOGBOSSI?node-id=1-2&t=UfON9kHw2XW9VKB9-1
+
+Le prototype HTML local reste distinct du fichier Figma.
 
 ======================================================================
 QUALITÉ — RÉSUMÉ
@@ -221,9 +222,9 @@ CONTRÔLES TECHNIQUES EFFECTUÉS
 
 CHECKLIST FINALE D’AUTO-CONTRÔLE
 --------------------------------
-[x] Wireframe desktop + mobile et prompts v1/v2 sauvegardés.
+[x] Wireframe desktop + mobile, 8 exports Stitch v2 et prompts v1/v2 sauvegardés.
 [x] Prototype local avec 6 interactions documentées + navigation entre 4 pages.
-[ ] Prototype Figma publié et lien ajouté (action manuelle décrite plus haut).
+[x] Fichier Figma finalisé et lien ajouté (lien fourni).
 [x] HTML sémantique + navigation cohérente sur les 4 pages.
 [x] CSS Flex/Grid + 3 breakpoints.
 [x] JS : validation du formulaire + feedback utilisateur.
@@ -237,5 +238,5 @@ CHECKLIST FINALE D’AUTO-CONTRÔLE
 POUR LA REMISE
 --------------
 Le ZIP SOGBOSSI_Wilson_ProjetFinal_Semaine6.zip est fourni à la racine du dépôt et contient
-ce dossier complet. Avant de le remettre, remplacez les projets de démonstration et publiez
-le prototype Figma si le tuteur exige le lien.
+ce dossier complet. Avant de le remettre, remplacez les projets de démonstration par vos
+vraies réalisations. Le lien du fichier Figma est consigné dans la section « CONCEPTION ».
