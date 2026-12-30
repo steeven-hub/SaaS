@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contactez Wilson Bienvenu SOGBOSSI via le formulaire de portfolio en français.">
+  <meta name="theme-color" content="#f7f8f4">
+  <title>Contact — Wilson Bienvenu SOGBOSSI</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Wilson Bienvenu SOGBOSSI — accueil">
+        <span class="brand-mark" aria-hidden="true">WBS</span>
+        <span>Wilson Bienvenu SOGBOSSI</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="main-nav" id="menu-principal" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="index.html#competences">Compétences</a></li>
+          <li><a href="projects.html">Projets</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero hero--compact" id="presentation" aria-labelledby="contact-hero-title">
+      <div class="container">
+        <p class="eyebrow">Contact · Discutons</p>
+        <h1 id="contact-hero-title">Une idée ? Écrivons-la ensemble.</h1>
+        <p class="lead">Utilisez le formulaire pour décrire votre besoin. Les champs sont validés dans le navigateur et un message de confirmation apparaît après vérification.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="#contact">Remplir le formulaire <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="projects.html">Voir les projets</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-details">
+          <p class="eyebrow">Coordonnées</p>
+          <h2 id="contact-title">Restons en contact</h2>
+          <p>Pour ce projet pédagogique, le formulaire est une démonstration front-end. Il ne transmet aucune donnée à un serveur.</p>
+          <address>
+            <p>Cotonou, Bénin</p>
+            <p><a href="mailto:wilsonbienvenussi@gmail.com">wilsonbienvenussi@gmail.com</a></p>
+          </address>
+          <p class="content-note">Remplacez cette adresse d’exemple par votre e-mail personnel avant la remise.</p>
+        </div>
+        <form class="contact-form" data-contact-form novalidate>
+          <div class="form-field">
+            <label for="name">Nom <span class="required-mark" aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required data-validate aria-describedby="name-hint name-error">
+            <p class="field-hint" id="name-hint">Au moins 2 caractères.</p>
+            <p class="field-error" id="name-error" data-error-for="name"></p>
+          </div>
+          <div class="form-field">
+            <label for="email">Adresse e-mail <span class="required-mark" aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required data-validate aria-describedby="email-hint email-error">
+            <p class="field-hint" id="email-hint">Par exemple : nom@exemple.com.</p>
+            <p class="field-error" id="email-error" data-error-for="email"></p>
+          </div>
+          <div class="form-field">
+            <label for="message">Message <span class="required-mark" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" required data-validate aria-describedby="message-hint message-error"></textarea>
+            <p class="field-hint" id="message-hint">Décrivez votre besoin en 20 caractères minimum.</p>
+            <p class="field-error" id="message-error" data-error-for="message"></p>
+          </div>
+          <button class="button button-primary" type="submit">Envoyer le message</button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          <p class="form-note">Démo sans envoi réseau : pour une version en ligne, connectez ce formulaire à un service d’e-mail.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">© <span data-year>2026</span> Wilson Bienvenu SOGBOSSI · Projet pédagogique</p>
+      <nav class="footer-nav" aria-label="Navigation de pied de page">
+        <ul>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="projects.html">Projets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Revenir en haut de la page" hidden>↑</button>
+</body>
+</html>
