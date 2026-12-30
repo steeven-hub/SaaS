@@ -2,7 +2,8 @@
 
 Le fichier `prototype.html` est une maquette interactive locale et autonome. Il ne contient
 aucune ressource externe et implémente **6 interactions**. Son JavaScript est intentionnel ;
-les huit exports HTML de `../exports_stitch/` restent statiques et sans JavaScript.
+les huit exports HTML de `../exports_stitch/` utilisent leur propre script local pour le menu
+mobile et la validation des formulaires de démonstration.
 
 | # | Interaction | État de départ | État après action | Preuve dans le prototype |
 | --- | --- | --- | --- | --- |

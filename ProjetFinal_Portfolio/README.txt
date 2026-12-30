@@ -1,59 +1,90 @@
 PROJET FINAL — PORTFOLIO PERSONNEL
-Cours Développement Web · Niveau débutant · Semaine 6
+Cours Développement Web · Niveau débutant · Version intégrée 2026-12-30
 ======================================================================
 
 OBJECTIF
 --------
-Réaliser un mini-site portfolio responsive en HTML sémantique, CSS3 et JavaScript,
-avec une conception low-fidelity, des interactions et une démarche qualité documentée.
+Livrer un mini-site portfolio responsive en HTML sémantique, CSS3 et JavaScript,
+avec huit maquettes desktop/mobile et les quatre photographies fournies.
 
-Ce dossier suit l’arborescence demandée par l’énoncé. Le nom et l’adresse e-mail ont été
-personnalisés avec les informations de Wilson Bienvenu SOGBOSSI. Les trois projets restent
-des contenus de démonstration à remplacer par vos vraies réalisations avant la remise.
+Les huit HTML v2 et les quatre JPG du fichier zip.zip / des pièces jointes ont été
+intégrés. Les anciens projets Atlas, Nova et ÉcoScore ont été retirés du site :
+les trois projets sont maintenant Boulangerie, Liste de tâches et Association.
+Le fichier zip.zip source reste inchangé. Le livrable est la version statique
+HTML/CSS/JS décrite dans ce README.
 
 CONTENU DU DOSSIER
 ------------------
 ProjetFinal_Portfolio/
+  site/
+    index.html                      Accueil : présentation, À propos, Compétences,
+                                    Projets et Contact
+    projects.html                   Projets, filtres et Compétences mobilisées
+    about.html                      Portrait, parcours et Compétences clés
+    contact.html                    Coordonnées et formulaire de contact
+    css/style.css                   Feuille de style responsive commune
+    js/app.js                       Menu, filtres, validation et retour en haut
+    assets/favicon.svg              Icône locale
+    assets/images/                  Quatre JPG optimisés (voir tableau ci-dessous)
   wireframe/
-    prompts/
-      prompt_v1.txt                 Prompt initial de wireframe
-      prompt_v2.txt                 Prompt amélioré (sobriété + accessibilité)
     exports_stitch/
-      wireframe-desktop.svg         Wireframe low-fidelity desktop
-      wireframe-mobile.svg          Wireframe low-fidelity mobile
-      screens/                      8 exports HTML Stitch v2 desktop + mobile
-      README.txt                    Description des exports et corrections
+      screens/                      Huit HTML v2 desktop + mobile
+      assets/wireframes.css         Styles communs des maquettes
+      assets/wireframes.js          Menu mobile et validation des maquettes
+      wireframe-desktop.svg         Archive low-fidelity v1
+      wireframe-mobile.svg          Archive low-fidelity v1
+      README.txt                    Guide des exports
     figma/
       prototype.html                Prototype interactif local autonome
-      interactions.md               6 interactions + navigation et statut Figma déclaré
+      interactions.md               Interaction et navigation documentées
       README.md                     Guide du dossier de conception
-  site/
-    index.html                      Accueil + toutes les sections obligatoires
-    projects.html                   Page Projets avec filtres
-    about.html                      Page À propos + compétences
-    contact.html                    Page Contact + formulaire
-    css/style.css                   Unique feuille de style Flex/Grid
-    js/app.js                       Interactions et validation, chargé avec defer
-    assets/
-      favicon.svg                   Icône locale légère
-      images/
-        hero-workspace.svg          Illustration de présentation
-        projet-atlas.svg            Illustration projet 1
-        projet-nova.svg             Illustration projet 2
-        projet-eco.svg              Illustration projet 3
+    prompts/                        Prompts v1 et v2
   README.txt                        Ce guide et le rapport qualité
 
-LES 4 PAGES ET LES SECTIONS
----------------------------
-- index.html : Hero/Présentation, À propos, Compétences, Projets et Contact.
-- projects.html : présentation, filtres, trois projets et lien vers le profil.
-- about.html : présentation, approche, compétences et appel au contact.
-- contact.html : présentation, coordonnées et formulaire validé en JavaScript.
+LES QUATRE PAGES DU SITE
+------------------------
+- index.html : hero avec portrait, À propos, quatre compétences, trois projets et contact.
+- projects.html : présentation, filtres HTML/CSS, JavaScript et Wireframe, trois projets,
+  puis Compétences mobilisées.
+- about.html : portrait, approche, parcours et quatre compétences clés.
+- contact.html : coordonnées et formulaire validé en JavaScript.
 
-La navigation principale est présente sur les quatre pages. Sur l’accueil, les CTA
-« Voir mes projets » et « Me contacter » utilisent des ancres (#projets et #contact).
-Le formulaire est front-end uniquement : il affiche des erreurs et une confirmation,
-mais n’envoie aucune donnée à un serveur.
+La navigation principale est présente sur les quatre pages. Le menu mobile utilise
+aria-expanded et se ferme avec Échap. Les filtres mettent à jour les cartes et un statut
+ARIA. Le formulaire demande un nom d’au moins 2 caractères, une adresse e-mail valide et
+un message d’au moins 20 caractères ; il affiche les erreurs, place le focus sur le premier
+champ invalide et confirme une validation réussie. Il ne transmet aucune donnée à un serveur.
+
+LES HUIT MAQUETTES DESKTOP / MOBILE
+-----------------------------------
+Les exports v2 sont dans wireframe/exports_stitch/screens/, avec les noms des fichiers
+fournis : Accueil, Projets, __propos et Contact, chacun en desktop 1200 px et mobile 390 px.
+Les liens Stitch relatifs ont été remplacés par des liens entre ces pages et leurs ancres.
+
+Les exports conservent leur CSS de maquette et utilisent aussi :
+- wireframe/exports_stitch/assets/wireframes.css ;
+- wireframe/exports_stitch/assets/wireframes.js.
+
+Le script local gère le menu mobile et la validation des quatre formulaires de maquette.
+Les formulaires restent des démonstrations sans envoi réseau. Pour conserver les liens des
+images, ouvrir les pages depuis l’arborescence complète ProjetFinal_Portfolio/.
+
+IMAGES FOURNIES ET OPTIMISATION
+-------------------------------
+Les photos sont des illustrations des thèmes, pas des captures d’écran des interfaces.
+Les originaux restent dans zip.zip ; les copies du site ont été redimensionnées à 960 px
+de large, suppression des métadonnées et compressées en JPEG.
+
+Fichier                              Dimensions optimisées   Taille
+portrait_wilson_1798640677613.jpg    960 × 717               57 425 octets
+project_boulangerie_1798640676123.jpg 960 × 536              92 091 octets
+project_todo_app_1798640675907.jpg   960 × 536               65 348 octets
+project_association_1798640676503.jpg 960 × 536              123 599 octets
+
+Les dimensions d’origine étaient respectivement 1200 × 896 pour le portrait et
+1376 × 768 pour les trois photos de projets. Les attributs width/height des pages
+correspondent aux versions optimisées. Les images sous la ligne de flottaison sont lazy ;
+le portrait principal utilise fetchpriority="high".
 
 OUVERTURE ET PUBLICATION LOCALE
 -------------------------------
@@ -63,189 +94,76 @@ Pour tester comme un site en ligne depuis ce dossier :
   python3 -m http.server 8000 --directory site
 puis ouvrir http://localhost:8000/.
 
-Pour une publication GitHub Pages optionnelle, publiez le contenu du dossier site/
-et conserver les chemins relatifs entre les pages, le CSS, le JS et les assets.
+Pour une publication GitHub Pages optionnelle, publier le contenu de site/ avec ses
+chemins relatifs. Pour consulter les maquettes, conserver le dossier complet et ouvrir,
+par exemple, wireframe/exports_stitch/screens/accueil-desktop/Accueil_v2___Desktop__1200px_.html.
 
-PERSONNALISATION AVANT REMISE
------------------------------
-Le nom « Wilson Bienvenu SOGBOSSI », le monogramme « WBS » et l’adresse e-mail ont déjà
-été intégrés dans les quatre pages HTML.
-1. Remplacer les trois projets de démonstration par 2 à 4 vrais projets.
-2. Remplacer les illustrations par vos propres images légères si souhaité, en gardant
-   des dimensions adaptées, un attribut alt pertinent et des formats compressés.
-3. Le ZIP est nommé SOGBOSSI_Wilson_ProjetFinal_Semaine6.zip ; conservez ce format pour la remise.
+RAPPORT QUALITÉ
+===============
+1) STRUCTURE SÉMANTIQUE
+   header, nav, main, section et footer sont utilisés ; chaque page a un lien d’évitement
+   vers #contenu sur le site principal et un H1 sur les douze documents HTML.
 
-CONCEPTION : WIREFRAME ET PROTOTYPE
------------------------------------
-Les prompts v1 et v2 sont archivés dans wireframe/prompts/. Les huit exports HTML Stitch v2
-ont été harmonisés dans wireframe/exports_stitch/screens/ : Accueil, Projets, À propos et
-Contact, en desktop 1200 px et mobile 390 px. Ils conservent leurs noms -copy-…, leur CSS
-intégré, l’absence de JavaScript et de ressources externes, un H1 par page et des liens/ancres
-fonctionnels. La taille du texte CSS est d’au moins 16 px et Projets mobile contient la section
-« Compétences mobilisées ». Les exports sont statiques : leurs formulaires illustrent les
-états sans envoyer de données. Les SVG low-fidelity sont des archives v1, pas la référence v2.
+2) HIÉRARCHIE ET navigation
+   Les titres H1/H2/H3 sont hiérarchisés. Les liens entre pages, les ancres, les ressources
+   CSS/JS/JPG et les références ARIA ont été contrôlés statiquement.
 
-Le prototype local wireframe/figma/prototype.html contient 6 interactions :
-menu mobile, ancres, filtres de projets, erreurs de formulaire, confirmation
-et retour en haut. Il reprend les trois projets et les règles de validation des exports v2.
-La navigation entre les 4 pages est implémentée dans le site final, qui n’a pas été réécrit.
-Le tableau détaillé se trouve dans wireframe/figma/interactions.md.
+3) IMAGES ET ALTERNATIVES
+   Les 24 images des douze documents ont un alt non vide et des dimensions. Les alternatives
+   décrivent les photographies sans présenter les photos comme des captures de projets.
 
-PROTOTYPE FIGMA : le travail sur le fichier « Portfolio — Wilson Bienvenu SOGBOSSI » est
-déclaré terminé par l’utilisateur. Lien fourni :
-https://www.figma.com/design/m2X0rb8Bhk85rOidbM8l2y/Portfolio-%E2%80%94-Wilson-Bienvenu-SOGBOSSI?node-id=1-2&t=UfON9kHw2XW9VKB9-1
+4) FORMULAIRES ET FEEDBACK
+   Les champs requis ont des labels for/id et aria-describedby. Les erreurs sont textuelles,
+   les champs invalides reçoivent aria-invalid et le focus est déplacé vers le premier champ
+   invalide. Une confirmation et une réinitialisation sont affichées après validation.
 
-Le prototype HTML local reste distinct du fichier Figma.
+5) CLAVIER, FOCUS ET CONTRASTE
+   Les styles :focus-visible, les boutons d’au moins 44 px et les libellés ARIA sont conservés.
+   La palette du site utilise un texte principal #17232d, un texte secondaire #52616b et des
+   boutons blancs sur vert foncé ; les maquettes conservent leurs contrastes noir/blanc.
 
-======================================================================
-QUALITÉ — RÉSUMÉ
-======================================================================
-Méthode : après la première version fonctionnelle, un audit a été réalisé sur la
-structure, l’accessibilité, les performances, le formulaire et les ressources. Les
-corrections sont appliquées dans les fichiers du site. Les preuves sont les fichiers
-indiqués ci-dessous et les résultats de contrôle consignés à la fin de ce document.
+6) RESPONSIVE
+   Le site utilise Flexbox/Grid et des media queries à 900 px, 768 px et 480 px. Les maquettes
+   ont des largeurs cibles de 1200 px et 390 px, avec des grilles empilées sur mobile.
 
-1) ACCESSIBILITÉ — STRUCTURE SÉMANTIQUE
-- Problème détecté : des blocs génériques peuvent rendre la structure peu compréhensible
-  aux technologies d’assistance.
-- Correction : utilisation de header, nav, main, section et footer, avec un lien
-  d’évitement « Aller au contenu principal ».
-- Résultat final : chaque page possède une structure sémantique explicite.
-- Preuve : site/index.html, site/about.html, site/projects.html, site/contact.html.
+7) PERFORMANCE
+   Une seule feuille CSS et un script defer pour le site ; aucune police, bibliothèque ou
+   image distante. Les quatre JPG sont optimisés et les anciennes illustrations SVG du site
+   ont été retirées. Les ressources des maquettes sont locales.
 
-2) ACCESSIBILITÉ — HIÉRARCHIE DES TITRES
-- Problème détecté : plusieurs titres de même niveau peuvent brouiller la hiérarchie.
-- Correction : un seul H1 par page, puis des H2 pour les sections et des H3 pour les
-  cartes ou sous-sections.
-- Résultat final : hiérarchie vérifiée sur les quatre pages.
-- Preuve : attributs aria-labelledby et balises H1/H2/H3 dans les pages HTML.
+8) ROBUSTESSE JavaScript
+   site/js/app.js et wireframes.js passent node --check. Les interactions sont couvertes par
+   46 contrôles DOM jsdom : menu, Échap/focus, filtres, erreurs, e-mail, confirmation,
+   réinitialisation et retour en haut.
 
-3) ACCESSIBILITÉ — IMAGES
-- Problème détecté : une image sans alternative est inutilisable pour un lecteur d’écran.
-- Correction : attribut alt descriptif sur toutes les illustrations de contenu ; les
-  dimensions width/height sont renseignées pour limiter les déplacements de mise en page.
-- Résultat final : aucune illustration de contenu sans alt.
-- Preuve : images dans site/index.html et site/projects.html.
-
-4) ACCESSIBILITÉ — FORMULAIRE
-- Problème détecté : des champs sans label ou sans message d’erreur sont difficiles à
-  comprendre et à corriger.
-- Correction : label for/id associé à chaque champ, indications aria-describedby,
-  messages d’erreur texte et attribution de l’attribut aria-invalid.
-- Résultat final : les champs requis et les erreurs sont compréhensibles.
-- Preuve : formulaires de site/index.html et site/contact.html ; js/app.js.
-
-5) NAVIGATION CLAVIER ET FOCUS
-- Problème détecté : sans style de focus ou lien d’évitement, la navigation clavier est
-  difficile à suivre.
-- Correction : style :focus-visible, lien d’évitement, bouton menu avec aria-expanded,
-  fermeture avec Échap et retour du focus au bouton.
-- Résultat final : tous les liens et boutons restent accessibles au clavier.
-- Preuve : css/style.css et js/app.js.
-
-6) CONTRASTE ET LISIBILITÉ
-- Problème détecté : un texte gris trop clair sur fond clair réduit la lisibilité.
-- Correction : palette sobre avec texte principal #17232d, texte secondaire #52616b,
-  boutons avec texte blanc sur vert foncé et corps de texte de 16 px.
-- Mesures WCAG calculées : texte principal/fond 14,97:1, texte secondaire/fond 6,00:1,
-  bouton blanc/vert 6,43:1 (seuil AA pour texte normal : 4,5:1).
-- Résultat final : contrastes renforcés et texte de lecture confortable.
-- Preuve : variables de couleurs dans site/css/style.css.
-
-7) RESPONSIVE — BREAKPOINTS
-- Problème détecté : une grille desktop peut être illisible sur un écran étroit.
-- Correction : Grid/Flex, breakpoints à 900 px, 768 px et 480 px, menu mobile et cartes
-  empilées ; points de contrôle 360×640, 768×1024 et desktop.
-- Résultat final : mise en page adaptative sans défilement horizontal prévu.
-- Preuve : media queries dans site/css/style.css.
-
-8) PERFORMANCE — IMAGES ET MÉDIAS
-- Problème détecté : de grandes images ou des photos lourdes augmentent le poids et le
-  nombre de ressources.
-- Correction : illustrations SVG locales de 1 à 2 Ko, dimensions adaptées, loading="lazy"
-  pour les images sous la ligne de flottaison et decoding="async".
-- Résultat final : aucune image bitmap ou média distant ; images légères et réutilisables.
-- Preuve : dossier site/assets/images/ et attributs des balises img.
-
-9) PERFORMANCE — CSS, JS ET CHARGEMENT
-- Problème détecté : plusieurs fichiers de style, des dépendances ou un script bloquant
-  peuvent augmenter les requêtes et retarder le rendu.
-- Correction : une seule feuille css/style.css, un seul script js/app.js avec defer,
-  aucune police ou bibliothèque externe, fonctions JavaScript organisées.
-- Résultat final : ressources locales limitées et rendu non bloqué par le script.
-- Preuve : en-têtes des pages HTML et fichiers css/js.
-
-10) ROBUSTESSE — VALIDATION ET FEEDBACK
-- Problème détecté : des champs vides ou un e-mail incorrect peuvent passer inaperçus.
-- Correction : validation des champs requis, longueur minimale, expression régulière
-  d’e-mail, focus sur le premier champ invalide et message de succès après validation.
-- Résultat final : cas invalides gérés avec feedback utilisateur et confirmation.
-- Preuve : 16 contrôles DOM antérieurs sur le site et 22 contrôles DOM jsdom sur le
-  prototype harmonisé ; détail dans les contrôles techniques ci-dessous.
-
-11) ROBUSTESSE — LIENS ET CONSOLE
-- Problème détecté : un lien cassé ou une exception JavaScript dégrade l’expérience.
-- Correction : contrôle des fichiers et ancres locaux, syntaxe JavaScript vérifiée avec
-  Node, et absence d’appel réseau dans le formulaire de démonstration.
-- Résultat final : toutes les ressources testées répondent en HTTP 200 ; aucune erreur
-  JavaScript détectée pendant les tests DOM.
-- Preuve : rapport de contrôle ci-dessous.
-
-12) ÉCOCONCEPTION ET MOTION
-- Problème détecté : les polices distantes, animations et effets coûteux augmentent la
-  consommation et peuvent gêner certaines personnes.
-- Correction : système de polices local, une palette, des SVG légers et respect de
-  prefers-reduced-motion.
-- Résultat final : expérience claire avec moins de ressources et animations réduites.
-- Preuve : site/css/style.css et absence d’URL externe dans les ressources.
-
-MESURES DE PERFORMANCE (FICHIERS LIVRÉS)
-----------------------------------------
-Mesure indicative par les fichiers, hors en-têtes HTTP. Les images lazy de l’accueil sont
-incluses pour mesurer le chargement complet de la page.
-- index.html   : 8 ressources locales, 34 418 octets, soit environ 33,6 Ko.
-- projects.html: 7 ressources locales, 28 499 octets, soit environ 27,8 Ko.
-- about.html   : 4 ressources locales, 24 123 octets, soit environ 23,6 Ko.
-- contact.html : 4 ressources locales, 23 693 octets, soit environ 23,1 Ko.
-- Aucune requête vers une police, une bibliothèque ou une image externe.
-Pour une mesure DevTools exacte, ouvrir Network, recharger avec cache désactivé et
-comparer le transfert compressé par le serveur de publication.
+9) ÉCO-CONCEPTION ET MOTION
+   Les ressources sont locales, les images sont compressées et prefers-reduced-motion est
+   respecté par le site principal. Aucun envoi de formulaire n’est effectué.
 
 CONTRÔLES TECHNIQUES EFFECTUÉS
 ------------------------------
-- 4 pages HTML analysées : un H1 par page et balises sémantiques présentes.
-- 13 documents HTML (4 pages du site, 8 exports v2 et prototype) validés avec
-  html-validate, sans erreur.
-- Audit statique des 8 exports et du prototype : 0 erreur pour les H1, les identifiants,
-  les labels, les références ARIA, les liens/ancres et les ressources locales.
-- Parité des titres H1/H2/H3 vérifiée entre les quatre paires desktop/mobile.
-- 7 fichiers SVG analysés comme XML valides.
-- Syntaxe de site/js/app.js et du prototype validée avec Node.
-- Résultats antérieurs conservés pour le site inchangé : 16 contrôles DOM sur les pages
-  principales et 12 ressources testées via le serveur local, toutes en HTTP 200.
-- 22 contrôles DOM jsdom réussis sur le prototype harmonisé : menu, Échap et focus,
-  filtres, erreurs, e-mail, confirmation, réinitialisation et retour en haut.
-  jsdom ne valide pas le rendu responsive réel ; le menu a été forcé visible pour son test.
-- Les tests responsives sont prévus aux largeurs 360, 768 et desktop dans les media queries ;
-  un contrôle visuel dans deux navigateurs reste recommandé avant la remise.
+- 12 documents HTML analysés : 4 pages du site + 8 exports v2.
+- 24 images avec dimensions et alternatives ; 6 formulaires présents.
+- Audit statique : liens, ressources, ancres, IDs, labels, ARIA, H1 et alt sans erreur.
+- 46 contrôles DOM jsdom réussis sur le site et les huit exports.
+- Syntaxe Node validée pour les deux scripts JavaScript ; git diff --check sans erreur.
+- 12 ressources du site et 14 pages/ressources des maquettes testées en HTTP 200.
+- jsdom ne valide pas le rendu visuel réel : un contrôle dans un navigateur aux largeurs
+  360 px, 768 px et desktop reste recommandé avant la remise.
 
-CHECKLIST FINALE D’AUTO-CONTRÔLE
---------------------------------
-[x] Wireframe desktop + mobile, 8 exports Stitch v2 et prompts v1/v2 sauvegardés.
-[x] Prototype local avec 6 interactions documentées + navigation entre 4 pages.
-[x] Travail Figma déclaré terminé par l’utilisateur et lien ajouté (non vérifié dans Figma).
-[x] HTML sémantique + navigation cohérente sur les 4 pages.
-[x] CSS Flex/Grid + 3 breakpoints.
-[x] JS : validation du formulaire + feedback utilisateur.
-[x] Qualité : 12 améliorations documentées avec problème, correction et résultat.
-[x] Aucune erreur JavaScript détectée dans les tests DOM ; ressources testées HTTP 200.
-[x] ZIP propre + README.txt avec instructions et rapport qualité.
-[x] Nom et e-mail personnalisés avec les informations de Wilson Bienvenu SOGBOSSI.
-[ ] Remplacer les trois projets de démonstration par vos vraies réalisations.
-[ ] Faire un dernier contrôle visuel dans deux navigateurs et dans DevTools.
+PERSONNALISATION AVANT REMISE
+-----------------------------
+Les projets sont des démonstrations fictives. Vérifier le nom, l’adresse e-mail et les photos
+avant publication. Le formulaire est front-end uniquement : pour recevoir réellement les
+messages, il faudra le connecter à un service d’e-mail ou à un backend.
 
-POUR LA REMISE
---------------
-Le ZIP SOGBOSSI_Wilson_ProjetFinal_Semaine6.zip est fourni à la racine du dépôt et contient
-ce dossier complet. Avant de le remettre, remplacez les projets de démonstration par vos
-vraies réalisations. Le lien du fichier Figma est consigné dans la section « CONCEPTION ».
+Le fichier SOGBOSSI_Wilson_ProjetFinal_Semaine6.zip à la racine du dépôt contient ce dossier
+complet, y compris ce README. Le fichier zip.zip reste la source fournie et n’est pas confondu
+avec ce livrable final.
+
+CONCEPTION FIGMA
+----------------
+Le travail sur le fichier Figma « Portfolio — Wilson Bienvenu SOGBOSSI » était déclaré terminé
+par l’utilisateur dans la version précédente. Lien conservé pour référence :
+https://www.figma.com/design/m2X0rb8Bhk85rOidbM8l2y/Portfolio-%E2%80%94-Wilson-Bienvenu-SOGBOSSI?node-id=1-2&t=UfON9kHw2XW9VKB9-1
+Le prototype HTML local reste distinct du fichier Figma ; son contenu Figma n’a pas été modifié.

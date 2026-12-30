@@ -1,0 +1,34 @@
+/* Corrections communes aux huit exports v2. */
+.wf-img-real {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border: 1px solid #525252;
+  background-color: #e5e5e5;
+}
+
+.wf-nav-mobile[hidden],
+.wf-error-hint[hidden],
+.wf-confirm-box[hidden] {
+  display: none;
+}
+
+.wf-field input[aria-invalid="true"],
+.wf-field textarea[aria-invalid="true"] {
+  border-color: #a32626;
+}
+
+.wf-error-hint.is-error {
+  color: #a32626;
+  border-left-color: #a32626;
+}
+
+.wf-confirm-box.is-error {
+  color: #a32626;
+  border-color: #a32626;
+}
+
+.wf-confirm-box.is-success {
+  color: #084c42;
+  border-color: #0b6b5b;
+}
