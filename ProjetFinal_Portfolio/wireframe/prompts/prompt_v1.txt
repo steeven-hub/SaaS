@@ -1,0 +1,26 @@
+PROMPT V1 — WIREFRAME LOW-FIDELITY
+
+Tu es designer UX. Génère un wireframe low-fidelity d’un portfolio personnel pour un développeur web débutant.
+
+Écrans attendus :
+- Accueil desktop et mobile
+- Projets desktop et mobile
+- À propos desktop et mobile
+- Contact desktop et mobile
+
+Sections et composants :
+- header avec logo et navigation (Accueil, À propos, Compétences, Projets, Contact)
+- hero avec un seul H1, un court texte de présentation et deux CTA
+- à propos avec texte etpoints forts
+- compétences sous forme de cartes
+- projets sous forme de trois cartes avec image, titre et lien explicite
+- contact avec formulaire (nom, e-mail, message) et bouton d’envoi
+- footer avec navigation et mention de copyright
+
+Contraintes :
+- hiérarchiser clairement H1, H2 et H3
+- utiliser des blocs simples, sans couleurs définitives ni effets visuels
+- prévoir une navigation cohérente entre les écrans
+- penser au responsive desktop et mobile
+- conserver des libellés et des boutons explicites
+- privilégier la sobriété et la lisibilité

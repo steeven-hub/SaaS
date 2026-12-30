@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prototype local — Portfolio</title>
+  <style>
+    :root { --ink:#17232d; --muted:#52616b; --line:#c7d3cb; --bg:#f7f8f4; --accent:#0b6b5b; --soft:#dcefe8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:90px; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 Arial, sans-serif; }
+    a { color:var(--accent); }
+    button,input,textarea { font:inherit; }
+    :focus-visible { outline:3px solid #9a4d00; outline-offset:3px; }
+    .wrap { width:min(1000px,calc(100% - 32px)); margin:auto; }
+    header { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line); }
+    .bar { min-height:70px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .brand { color:var(--ink); font-weight:bold; text-decoration:none; }
+    nav ul { display:flex; gap:16px; margin:0; padding:0; list-style:none; }
+    nav a { color:var(--ink); text-decoration:none; }
+    .menu { display:none; padding:8px 12px; border:1px solid var(--line); background:#fff; color:var(--ink); }
+    .note { padding:10px 0; color:var(--muted); font-size:14px; }
+    section { padding:42px 0; border-top:1px solid var(--line); }
+    h1 { max-width:14ch; font-size:clamp(32px,6vw,58px); line-height:1.05; }
+    h2 { font-size:28px; }
+    .hero { display:grid; grid-template-columns:1.2fr .8fr; gap:30px; align-items:center; }
+    .block { min-height:180px; display:grid; place-items:center; border:2px dashed var(--line); background:var(--soft); color:var(--muted); text-align:center; }
+    .cta { display:inline-block; margin:8px 8px 8px 0; padding:10px 16px; border:1px solid var(--accent); border-radius:8px; background:var(--accent); color:#fff; text-decoration:none; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .card { padding:18px; border:1px solid var(--line); border-radius:12px; background:#fff; }
+    .card .visual { height:90px; margin-bottom:14px; border-radius:8px; background:var(--soft); }
+    .filters { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
+    .filters button { padding:8px 12px; border:1px solid var(--line); border-radius:20px; background:#fff; color:var(--ink); }
+    .filters button[aria-pressed="true"] { background:var(--accent); color:#fff; }
+    form { max-width:600px; padding:22px; border:1px solid var(--line); border-radius:12px; background:#fff; }
+    label { display:block; margin-top:12px; font-weight:bold; }
+    input,textarea { width:100%; margin-top:5px; padding:10px; border:1px solid #82948a; border-radius:6px; }
+    textarea { min-height:110px; }
+    .error { min-height:20px; margin:4px 0 0; color:#a32626; font-size:14px; }
+    .status { min-height:24px; margin-top:12px; font-weight:bold; }
+    .status.ok { color:var(--accent); }
+    .top { position:fixed; right:16px; bottom:16px; width:44px; height:44px; border:1px solid var(--line); border-radius:50%; background:#fff; color:var(--accent); }
+    footer { padding:24px 0; color:var(--muted); border-top:1px solid var(--line); }
+    @media(max-width:700px) {
+      .js .menu { display:block; }
+      .js nav { display:none; position:absolute; top:70px; left:0; right:0; padding:16px; background:var(--bg); border-bottom:1px solid var(--line); }
+      .js nav.open { display:block; }
+      nav ul { flex-direction:column; gap:10px; }
+      .hero,.cards { grid-template-columns:1fr; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#accueil">WBS / PROTOTYPE LOCAL</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="proto-nav">Menu</button>
+      <nav id="proto-nav" aria-label="Prototype">
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="note">Prototype HTML local : 6 interactions à transposer dans Figma. Aucun envoi réseau.</p>
+    <section class="hero" id="accueil">
+      <div>
+        <p>PROTOTYPE LOW / MID-FIDELITY</p>
+        <h1>Portfolio personnel</h1>
+        <p>Un seul H1, des CTA et une navigation vers les sections.</p>
+        <a class="cta" href="#projets">Voir les projets</a>
+        <a class="cta" href="#contact">Me contacter</a>
+      </div>
+      <div class="block">IMAGE LÉGÈRE</div>
+    </section>
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Texte de présentation et points forts.</p>
+    </section>
+    <section id="competences">
+      <h2>Compétences</h2>
+      <div class="cards">
+        <article class="card"><h3>HTML</h3><p>Structure sémantique.</p></article>
+        <article class="card"><h3>CSS</h3><p>Responsive et Grid.</p></article>
+        <article class="card"><h3>JavaScript</h3><p>Interactions et validation.</p></article>
+      </div>
+    </section>
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="filters" role="group" aria-label="Filtrer le prototype">
+        <button type="button" data-filter="all" aria-pressed="true">Tous</button>
+        <button type="button" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" data-filter="design" aria-pressed="false">Design</button>
+      </div>
+      <p class="status" data-filter-status role="status">3 projets affichés.</p>
+      <div class="cards">
+        <article class="card" data-category="web"><div class="visual"></div><h3>Projet Atlas</h3><p>Dashboard de données.</p></article>
+        <article class="card" data-category="design"><div class="visual"></div><h3>Projet Nova</h3><p>Interface responsive.</p></article>
+        <article class="card" data-category="web"><div class="visual"></div><h3>Projet ÉcoScore</h3><p>Suivi d’impact.</p></article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <form data-proto-form novalidate>
+        <label for="proto-name">Nom</label>
+        <input id="proto-name" name="name" type="text" required>
+        <p class="error" data-proto-error="name"></p>
+        <label for="proto-email">E-mail</label>
+        <input id="proto-email" name="email" type="email" required>
+        <p class="error" data-proto-error="email"></p>
+        <label for="proto-message">Message</label>
+        <textarea id="proto-message" name="message" required></textarea>
+        <p class="error" data-proto-error="message"></p>
+        <button class="cta" type="submit">Envoyer</button>
+        <p class="status" data-proto-status role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap">Prototype de conception · interactions menu, ancres, filtres, erreur, confirmation et retour haut.</footer>
+  <button class="top" type="button" data-top aria-label="Revenir en haut" hidden>↑</button>
+  <script>
+    (() => {
+      'use strict';
+      document.documentElement.classList.add('js');
+      const menu = document.querySelector('.menu');
+      const nav = document.querySelector('nav');
+      const closeMenu = () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded','false'); };
+      menu.addEventListener('click', () => {
+        const open = menu.getAttribute('aria-expanded') === 'true';
+        nav.classList.toggle('open', !open);
+        menu.setAttribute('aria-expanded', String(!open));
+      });
+      nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+      document.addEventListener('keydown', event => { if (event.key === 'Escape') { closeMenu(); menu.focus(); } });
+
+      const buttons = document.querySelectorAll('[data-filter]');
+      const cards = document.querySelectorAll('[data-category]');
+      const filterStatus = document.querySelector('[data-filter-status]');
+      buttons.forEach(button => button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+        let count = 0;
+        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        cards.forEach(card => {
+          const show = filter === 'all' || card.dataset.category === filter;
+          card.hidden = !show;
+          if (show) count += 1;
+        });
+        filterStatus.textContent = count + ' projet' + (count > 1 ? 's' : '') + ' affiché' + (count > 1 ? 's' : '') + '.';
+      }));
+
+      const form = document.querySelector('[data-proto-form]');
+      const status = document.querySelector('[data-proto-status]');
+      const fields = Array.from(form.querySelectorAll('input, textarea'));
+      const validate = field => {
+        const value = field.value.trim();
+        let message = '';
+        if (!value) message = 'Ce champ est requis.';
+        else if (field.name === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) message = 'Adresse e-mail invalide.';
+        else if (field.name === 'message' && value.length < 20) message = '20 caractères minimum.';
+        form.querySelector('[data-proto-error="' + field.name + '"]').textContent = message;
+        field.setAttribute('aria-invalid', String(Boolean(message)));
+        return !message;
+      };
+      fields.forEach(field => field.addEventListener('blur', () => validate(field)));
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        const results = fields.map(validate);
+        if (results.includes(false)) {
+          status.textContent = 'Corrigez les erreurs indiquées.';
+          status.className = 'status';
+          fields[results.indexOf(false)].focus();
+          return;
+        }
+        status.textContent = 'Confirmation : message validé (démo).';
+        status.className = 'status ok';
+        form.reset();
+      });
+
+      const top = document.querySelector('[data-top]');
+      const updateTop = () => { top.hidden = window.scrollY < 400; };
+      window.addEventListener('scroll', updateTop, { passive:true });
+      updateTop();
+      top.addEventListener('click', () => window.scrollTo({ top:0, behavior:'smooth' }));
+    })();
+  </script>
+</body>
+</html>

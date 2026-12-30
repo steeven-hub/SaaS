@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1100" viewBox="0 0 390 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Wireframe mobile du portfolio</title>
+  <desc id="desc">Maquette low-fidelity mobile avec menu, hero, sections empilées et formulaire.</desc>
+  <rect width="390" height="1100" fill="#f4f5f2"/>
+  <g font-family="Arial, sans-serif" fill="#17232d">
+    <text x="20" y="24" font-size="14" font-weight="bold">MOBILE · 390 px · Wireframe v1</text>
+    <rect x="20" y="40" width="350" height="64" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
+    <rect x="34" y="56" width="34" height="28" rx="5" fill="#d6ded8" stroke="#52616b"/>
+    <text x="80" y="76" font-size="15" font-weight="bold">LOGO / NOM</text>
+    <rect x="320" y="54" width="36" height="34" rx="5" fill="#eaf0eb" stroke="#52616b"/>
+    <text x="329" y="76" font-size="18">≡</text>
+    <rect x="20" y="124" width="350" height="240" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
+    <text x="36" y="150" font-size="12" font-weight="bold">HERO / H1 + CTA</text>
+    <text x="36" y="180" font-size="21" font-weight="bold">H1 · Titre principal</text>
+    <rect x="36" y="198" width="280" height="10" rx="5" fill="#d6ded8"/>
+    <rect x="36" y="218" width="250" height="10" rx="5" fill="#d6ded8"/>
+    <rect x="36" y="248" width="130" height="38" rx="6" fill="#dcefe8" stroke="#0b6b5b" stroke-width="2"/>
+    <text x="52" y="272" font-size="12">CTA 1</text>
+    <rect x="178" y="248" width="130" height="38" rx="6" fill="#fff" stroke="#52616b" stroke-width="2"/>
+    <text x="194" y="272" font-size="12">CTA 2</text>
+    <rect x="36" y="306" width="318" height="36" rx="6" fill="#eaf0eb" stroke="#a7b5ad" stroke-dasharray="6 4"/>
+    <text x="126" y="329" font-size="12">IMAGE LÉGÈRE</text>
+    <rect x="20" y="384" width="350" height="140" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
+    <text x="36" y="412" font-size="13" font-weight="bold">H2 · À PROPOS</text>
+    <rect x="36" y="432" width="310" height="10" rx="5" fill="#d6ded8"/>
+    <rect x="36" y="454" width="280" height="10" rx="5" fill="#d6ded8"/>
+    <rect x="36" y="476" width="300" height="10" rx="5" fill="#d6ded8"/>
+    <rect x="20" y="544" width="350" height="160" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
+    <text x="36" y="572" font-size="13" font-weight="bold">H2 · COMPÉTENCES</text>
+    <rect x="36" y="592" width="96" height="86" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
+    <rect x="147" y="592" width="96" height="86" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
+    <rect x="258" y="592" width="96" height="86" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
+    <text x="48" y="640" font-size="11">H3 · HTML</text>
+    <text x="159" y="640" font-size="11">H3 · CSS</text>
+    <text x="270" y="640" font-size="11">H3 · JS</text>
+    <rect x="20" y="724" width="350" height="190" rx="8" fill="#fff" stroke="#52616b" stroke-width="2"/>
+    <text x="36" y="752" font-size="13" font-weight="bold">H2 · PROJETS</text>
+    <rect x="36" y="772" width="318" height="54" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
+    <text x="52" y="804" font-size="12">CARTE 1 · image + H3 + lien</text>
+    <rect x="36" y="836" width="318" height="54" rx="6" fill="#eaf0eb" stroke="#a7b5ad"/>
+    <text x="52" y="868" font-size="12">CARTE 2 · image + H3 + lien</text>
+    <rect x="20" y="934" width="350" height="136" rx="8" fill="#eaf0eb" stroke="#52616b" stroke-width="2"/>
+    <text x="36" y="960" font-size="13" font-weight="bold">H2 · CONTACT / FORMULAIRE</text>
+    <rect x="36" y="978" width="150" height="28" rx="4" fill="#fff" stroke="#52616b"/>
+    <rect x="198" y="978" width="156" height="28" rx="4" fill="#fff" stroke="#52616b"/>
+    <rect x="36" y="1016" width="318" height="28" rx="4" fill="#fff" stroke="#52616b"/>
+    <text x="36" y="1094" font-size="12">FOOTER · menu mobile accessible au clavier</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+PROMPT V2 — WIREFRAME AMÉLIORÉ, SOBRIÉTÉ ET ACCESSIBILITÉ
+
+Améliore le wireframe low-fidelity précédent d’un portfolio personnel avec les précisions suivantes.
+
+Structure :
+- header/nav, hero (un seul H1 + CTA « Voir mes projets » et « Me contacter »), à propos, compétences, projets (3 cartes), contact (formulaire), footer.
+- Prévoir les versions desktop (1200 px) et mobile (390 px) pour Accueil, Projets, À propos et Contact.
+- Indiquer la hiérarchie H1/H2/H3, les ancres des sections et l’ordre de lecture.
+
+Accessibilité :
+-labels associés à chaque champ du formulaire, messages d’erreur visibles et confirmation après envoi.
+- liens avec des textes explicites, focus visible, navigation clavier possible et lien d’évitement vers le contenu.
+- images avec texte alternatif pertinent ; contraste lisible et taille de texte confortable.
+
+Éco-conception et responsive :
+- limiter les images à des illustrations SVG légères et réutiliser une seule feuille de style.
+- éviter les polices externes, les animations lourdes et les effets d’ombre inutiles.
+- prévoir les breakpoints tablet et mobile, avec une navigation mobile accessible.
+
+Livrable :
+- deux exports low-fidelity (desktop et mobile) avec des blocs numérotés et leurs libellés.
