@@ -18,13 +18,16 @@
       outline: 3px solid #171717;
       outline-offset: 2px;
     }
-    .wf-page { width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
+    .wf-page {
+      width: 100%; max-width: 390px; margin: 0 auto; background-color: #ffffff; overflow-wrap: break-word; }
     .wf-badge-bar {
+      flex-wrap: wrap;
+      gap: 8px;
       background-color: #f5f5f5;
       border-bottom: 1px solid #a3a3a3;
       padding: 6px 16px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12px;
+      font-size: 16px;
       color: #262626;
       display: flex;
       justify-content: space-between;
@@ -33,7 +36,7 @@
     .wf-tag {
       display: inline-block;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px;
+      font-size: 16px;
       font-weight: 700;
       color: #262626;
       background-color: #e5e5e5;
@@ -112,10 +115,12 @@
       position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
       gap: 6px; padding: 10px; overflow: hidden;
     }
+    .wf-img-portrait { height: 180px; }
+    .wf-img-project { height: 150px; }
     .wf-img-box svg { position: absolute; inset: 0; width: 100%; height: 100%; stroke: #a3a3a3; stroke-width: 1; }
     .wf-img-label {
       position: relative; z-index: 1; background-color: #ffffff; border: 1px solid #525252;
-      padding: 4px 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #171717; text-align: center;
+      padding: 4px 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #171717; text-align: center;
     }
     .wf-stack { display: flex; flex-direction: column; gap: 16px; }
     .wf-card { background-color: #ffffff; border: 1px solid #525252; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
@@ -135,7 +140,7 @@
     }
     .wf-field textarea { min-height: 110px; }
     .wf-error-hint {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #262626;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #262626;
       background-color: #f5f5f5; border-left: 3px solid #171717; padding: 4px 8px;
     }
     .wf-confirm-box {
@@ -179,10 +184,10 @@
         <p class="wf-subtitle">Développeur web débutant</p>
         <p>Je conçois et intègre des pages web simples, accessibles et éco-conçues en HTML, CSS et JavaScript.</p>
         <div class="wf-cta-col">
-          <a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html" class="wf-btn-primary">Voir mes projets</a>
-          <a href="../contact-mobile/ContactMobile-copy-728464.html" class="wf-btn-secondary">Me contacter</a>
+          <a href="#projets-m" class="wf-btn-primary">Voir mes projets</a>
+          <a href="#contact-m" class="wf-btn-secondary">Me contacter</a>
         </div>
-        <div class="wf-img-box" style="height: 180px;" role="img" aria-label="Portrait de Wilson Bienvenu SOGBOSSI">
+        <div class="wf-img-box wf-img-portrait" role="img" aria-label="Portrait de Wilson Bienvenu SOGBOSSI">
           <svg viewBox="0 0 358 180" preserveAspectRatio="none" aria-hidden="true">
             <line x1="0" y1="0" x2="358" y2="180" />
             <line x1="358" y1="0" x2="0" y2="180" />
@@ -231,11 +236,11 @@
       </section>
 
       <!-- Section Projets -->
-      <section class="wf-section wf-section-alt" aria-labelledby="projets-m-title">
+      <section id="projets-m" class="wf-section wf-section-alt" aria-labelledby="projets-m-title">
         <h2 id="projets-m-title"><span class="wf-tag">H2</span>Projets de démonstration</h2>
         <div class="wf-stack">
-          <article class="wf-card">
-            <div class="wf-img-box" style="height: 150px;" role="img" aria-label="Aperçu du site vitrine Boulangerie">
+          <article class="wf-card" id="p1">
+            <div class="wf-img-box wf-img-project" role="img" aria-label="Aperçu du site vitrine Boulangerie">
               <svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
                 <line x1="0" y1="0" x2="320" y2="150" />
                 <line x1="320" y1="0" x2="0" y2="150" />
@@ -244,12 +249,12 @@
               <span class="wf-img-label">alt="Aperçu du site vitrine Boulangerie"</span>
             </div>
             <h3><span class="wf-tag">H3</span>Site vitrine — Boulangerie</h3>
-            <p>Maquette de site vitrine avec horaires, produits et plan d'accès (démonstration).</p>
-            <a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html" class="wf-link">Voir le projet : Site vitrine Boulangerie</a>
+            <p>Page d'accueil et page produits pour une boulangerie fictive, avec horaires d'ouverture et formulaire simple.</p>
+            <a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html#p1" class="wf-link">Voir le projet : Site vitrine Boulangerie</a>
           </article>
 
-          <article class="wf-card">
-            <div class="wf-img-box" style="height: 150px;" role="img" aria-label="Aperçu de l'application Liste de tâches">
+          <article class="wf-card" id="p2">
+            <div class="wf-img-box wf-img-project" role="img" aria-label="Aperçu de l'application Liste de tâches">
               <svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
                 <line x1="0" y1="0" x2="320" y2="150" />
                 <line x1="320" y1="0" x2="0" y2="150" />
@@ -258,12 +263,12 @@
               <span class="wf-img-label">alt="Aperçu de l'application Liste de tâches"</span>
             </div>
             <h3><span class="wf-tag">H3</span>Liste de tâches interactive</h3>
-            <p>Interface simple pour ajouter, cocher et filtrer des tâches quotidiennes (démonstration).</p>
-            <a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html" class="wf-link">Voir le projet : Liste de tâches</a>
+            <p>Application de démonstration pour ajouter, cocher et supprimer des tâches quotidiennes.</p>
+            <a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html#p2" class="wf-link">Voir le projet : Liste de tâches interactive</a>
           </article>
 
-          <article class="wf-card">
-            <div class="wf-img-box" style="height: 150px;" role="img" aria-label="Aperçu de la page Association">
+          <article class="wf-card" id="p3">
+            <div class="wf-img-box wf-img-project" role="img" aria-label="Aperçu de la page Association">
               <svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
                 <line x1="0" y1="0" x2="320" y2="150" />
                 <line x1="320" y1="0" x2="0" y2="150" />
@@ -272,36 +277,35 @@
               <span class="wf-img-label">alt="Aperçu de la page Association"</span>
             </div>
             <h3><span class="wf-tag">H3</span>Page d'accueil — Association</h3>
-            <p>Présentation d'une association locale avec agenda et adhésion (démonstration).</p>
-            <a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html" class="wf-link">Voir le projet : Page Association</a>
+            <p>Page principale d'une association culturelle fictive avec présentation des activités.</p>
+            <a href="../projets-mobile/ProjetsMobile-copy-4c3e5d.html#p3" class="wf-link">Voir le projet : Page Association</a>
           </article>
         </div>
       </section>
 
       <!-- Section Contact -->
-      <section class="wf-section" aria-labelledby="contact-m-title">
+      <section id="contact-m" class="wf-section" aria-labelledby="contact-m-title">
         <h2 id="contact-m-title"><span class="wf-tag">H2</span>Contact</h2>
         <p class="wf-req-note">Les champs marqués <span class="wf-req">*</span> sont obligatoires.</p>
-        <form class="wf-form" action="#" method="post" novalidate>
+        <p class="wf-req-note" id="form-static-note">Maquette statique : les états d’erreur et de confirmation sont illustrés ; aucune donnée n’est envoyée.</p>
+        <form class="wf-form" aria-label="Maquette statique du formulaire de contact">
           <div class="wf-field">
             <label for="nom-m">Nom <span class="wf-req">* (obligatoire)</span></label>
-            <input id="nom-m" name="nom" type="text" required aria-required="true" placeholder="Votre nom complet">
-            <span class="wf-error-hint">[Erreur] Veuillez saisir votre nom complet.</span>
+            <input id="nom-m" name="name" type="text" required aria-required="true" minlength="2" autocomplete="name" placeholder="Votre nom complet" aria-describedby="nom-error">
+            <span class="wf-error-hint" id="nom-error">[Aperçu d’erreur] Indiquez votre nom.</span>
           </div>
           <div class="wf-field">
             <label for="email-m">E-mail <span class="wf-req">* (obligatoire)</span></label>
-            <input id="email-m" name="email" type="email" required aria-required="true" placeholder="exemple@domaine.com">
-            <span class="wf-error-hint">[Erreur] Veuillez saisir un e-mail valide.</span>
+            <input id="email-m" name="email" type="email" required aria-required="true" autocomplete="email" inputmode="email" placeholder="nom@exemple.com" aria-describedby="email-error">
+            <span class="wf-error-hint" id="email-error">[Aperçu d’erreur] Indiquez une adresse e-mail valide, par exemple nom@exemple.com.</span>
           </div>
           <div class="wf-field">
             <label for="message-m">Message <span class="wf-req">* (obligatoire)</span></label>
-            <textarea id="message-m" name="message" required aria-required="true" placeholder="Écrivez votre message ici..."></textarea>
-            <span class="wf-error-hint">[Erreur] Veuillez rédiger votre message.</span>
+            <textarea id="message-m" name="message" required aria-required="true" minlength="20" placeholder="Décrivez votre demande ou votre projet..." aria-describedby="message-error"></textarea>
+            <span class="wf-error-hint" id="message-error">[Aperçu d’erreur] Écrivez votre message.</span>
           </div>
-          <button type="submit" class="wf-btn-primary">Envoyer</button>
-          <div class="wf-confirm-box" role="status">
-            <strong>[Confirmation après envoi]</strong> Merci, votre message a bien été envoyé.
-          </div>
+          <button type="submit" disabled class="wf-btn-primary" aria-label="Aperçu du bouton Envoyer le message" aria-describedby="form-static-note">Envoyer le message</button>
+          <div class="wf-confirm-box" role="note"><strong>[Aperçu de confirmation — démonstration]</strong> Merci ! Votre message est validé. Cette démo n’envoie aucun e-mail.</div>
         </form>
       </section>
     </main>

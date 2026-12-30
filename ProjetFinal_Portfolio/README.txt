@@ -25,7 +25,7 @@ ProjetFinal_Portfolio/
       README.txt                    Description des exports et corrections
     figma/
       prototype.html                Prototype interactif local autonome
-      interactions.md               6 interactions + navigation et instructions Figma
+      interactions.md               6 interactions + navigation et statut Figma déclaré
       README.md                     Guide du dossier de conception
   site/
     index.html                      Accueil + toutes les sections obligatoires
@@ -78,17 +78,21 @@ Le nom « Wilson Bienvenu SOGBOSSI », le monogramme « WBS » et l’adresse e-
 CONCEPTION : WIREFRAME ET PROTOTYPE
 -----------------------------------
 Les prompts v1 et v2 sont archivés dans wireframe/prompts/. Les huit exports HTML Stitch v2
-sont archivés dans wireframe/exports_stitch/screens/ : Accueil, Projets, À propos et Contact,
-en desktop 1200 px et mobile 390 px. Les SVG low-fidelity complètent ces références avec
-la structure des sections, la hiérarchie H1/H2/H3, la navigation et les CTA.
+ont été harmonisés dans wireframe/exports_stitch/screens/ : Accueil, Projets, À propos et
+Contact, en desktop 1200 px et mobile 390 px. Ils conservent leurs noms -copy-…, leur CSS
+intégré, l’absence de JavaScript et de ressources externes, un H1 par page et des liens/ancres
+fonctionnels. La taille du texte CSS est d’au moins 16 px et Projets mobile contient la section
+« Compétences mobilisées ». Les exports sont statiques : leurs formulaires illustrent les
+états sans envoyer de données. Les SVG low-fidelity sont des archives v1, pas la référence v2.
 
 Le prototype local wireframe/figma/prototype.html contient 6 interactions :
 menu mobile, ancres, filtres de projets, erreurs de formulaire, confirmation
-et retour en haut. La navigation entre les 4 pages est implémentée dans le site final.
+et retour en haut. Il reprend les trois projets et les règles de validation des exports v2.
+La navigation entre les 4 pages est implémentée dans le site final, qui n’a pas été réécrit.
 Le tableau détaillé se trouve dans wireframe/figma/interactions.md.
 
-PROTOTYPE FIGMA : le fichier « Portfolio — Wilson Bienvenu SOGBOSSI » a été finalisé
-manuellement. Lien fourni :
+PROTOTYPE FIGMA : le travail sur le fichier « Portfolio — Wilson Bienvenu SOGBOSSI » est
+déclaré terminé par l’utilisateur. Lien fourni :
 https://www.figma.com/design/m2X0rb8Bhk85rOidbM8l2y/Portfolio-%E2%80%94-Wilson-Bienvenu-SOGBOSSI?node-id=1-2&t=UfON9kHw2XW9VKB9-1
 
 Le prototype HTML local reste distinct du fichier Figma.
@@ -176,7 +180,8 @@ indiqués ci-dessous et les résultats de contrôle consignés à la fin de ce d
 - Correction : validation des champs requis, longueur minimale, expression régulière
   d’e-mail, focus sur le premier champ invalide et message de succès après validation.
 - Résultat final : cas invalides gérés avec feedback utilisateur et confirmation.
-- Preuve : 19 contrôles DOM automatisés réussis, dont 16 sur les pages principales.
+- Preuve : 16 contrôles DOM antérieurs sur le site et 22 contrôles DOM jsdom sur le
+  prototype harmonisé ; détail dans les contrôles techniques ci-dessous.
 
 11) ROBUSTESSE — LIENS ET CONSOLE
 - Problème détecté : un lien cassé ou une exception JavaScript dégrade l’expérience.
@@ -209,14 +214,18 @@ comparer le transfert compressé par le serveur de publication.
 CONTRÔLES TECHNIQUES EFFECTUÉS
 ------------------------------
 - 4 pages HTML analysées : un H1 par page et balises sémantiques présentes.
-- 5 documents HTML (4 pages + prototype) validés avec html-validate, sans erreur.
-- Liens de fichiers et références d’ID vérifiés ; toutes les ressources locales existent.
+- 13 documents HTML (4 pages du site, 8 exports v2 et prototype) validés avec
+  html-validate, sans erreur.
+- Audit statique des 8 exports et du prototype : 0 erreur pour les H1, les identifiants,
+  les labels, les références ARIA, les liens/ancres et les ressources locales.
+- Parité des titres H1/H2/H3 vérifiée entre les quatre paires desktop/mobile.
 - 7 fichiers SVG analysés comme XML valides.
 - Syntaxe de site/js/app.js et du prototype validée avec Node.
-- 19 contrôles DOM réussis : 16 sur les pages principales et 3 sur le prototype,
-  couvrant menu, Échap, filtres, erreurs, e-mail, confirmation, réinitialisation,
-  retour haut et année dynamique.
-- 12 ressources du site testées via le serveur local : toutes répondent HTTP 200.
+- Résultats antérieurs conservés pour le site inchangé : 16 contrôles DOM sur les pages
+  principales et 12 ressources testées via le serveur local, toutes en HTTP 200.
+- 22 contrôles DOM jsdom réussis sur le prototype harmonisé : menu, Échap et focus,
+  filtres, erreurs, e-mail, confirmation, réinitialisation et retour en haut.
+  jsdom ne valide pas le rendu responsive réel ; le menu a été forcé visible pour son test.
 - Les tests responsives sont prévus aux largeurs 360, 768 et desktop dans les media queries ;
   un contrôle visuel dans deux navigateurs reste recommandé avant la remise.
 
@@ -224,7 +233,7 @@ CHECKLIST FINALE D’AUTO-CONTRÔLE
 --------------------------------
 [x] Wireframe desktop + mobile, 8 exports Stitch v2 et prompts v1/v2 sauvegardés.
 [x] Prototype local avec 6 interactions documentées + navigation entre 4 pages.
-[x] Fichier Figma finalisé et lien ajouté (lien fourni).
+[x] Travail Figma déclaré terminé par l’utilisateur et lien ajouté (non vérifié dans Figma).
 [x] HTML sémantique + navigation cohérente sur les 4 pages.
 [x] CSS Flex/Grid + 3 breakpoints.
 [x] JS : validation du formulaire + feedback utilisateur.

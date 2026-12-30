@@ -16,6 +16,7 @@
     }
     a:focus-visible, button:focus-visible { outline: 3px solid #171717; outline-offset: 2px; }
     .wf-page {
+      overflow-wrap: break-word;
       width: 100%;
       max-width: 1200px;
       margin: 0 auto;
@@ -24,11 +25,13 @@
       border-right: 1px dashed #a3a3a3;
     }
     .wf-badge-bar {
+      flex-wrap: wrap;
+      gap: 8px;
       background-color: #f5f5f5;
       border-bottom: 1px solid #a3a3a3;
       padding: 8px 32px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 13px;
+      font-size: 16px;
       color: #262626;
       display: flex;
       justify-content: space-between;
@@ -37,7 +40,7 @@
     .wf-tag {
       display: inline-block;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12px;
+      font-size: 16px;
       font-weight: 700;
       color: #262626;
       background-color: #e5e5e5;
@@ -104,10 +107,12 @@
       position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
       gap: 6px; padding: 12px; overflow: hidden;
     }
+    .wf-img-portrait { height: 280px; }
+    .wf-stack-desktop { display: flex; flex-direction: column; gap: 20px; }
     .wf-img-box svg { position: absolute; inset: 0; width: 100%; height: 100%; stroke: #a3a3a3; stroke-width: 1; }
     .wf-img-label {
       position: relative; z-index: 1; background-color: #ffffff; border: 1px solid #525252;
-      padding: 4px 10px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #171717; text-align: center;
+      padding: 4px 10px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; color: #171717; text-align: center;
     }
     .wf-card { background-color: #ffffff; border: 1px solid #525252; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
     .wf-footer {
@@ -156,7 +161,7 @@
       <section class="wf-section wf-section-alt" aria-labelledby="parcours-title">
         <h2 id="parcours-title"><span class="wf-tag">H2</span>À propos : parcours et démarche</h2>
         <div class="wf-grid-2">
-          <div class="wf-img-box" style="height: 280px;" role="img" aria-label="Photo de profil de Wilson Bienvenu SOGBOSSI">
+          <div class="wf-img-box wf-img-portrait" role="img" aria-label="Photo de profil de Wilson Bienvenu SOGBOSSI">
             <svg viewBox="0 0 320 280" preserveAspectRatio="none" aria-hidden="true">
               <line x1="0" y1="0" x2="320" y2="280" />
               <line x1="320" y1="0" x2="0" y2="280" />
@@ -164,7 +169,7 @@
             <span class="wf-img-label">[Image légère — Portrait]</span>
             <span class="wf-img-label">alt="Photo de profil de Wilson Bienvenu SOGBOSSI"</span>
           </div>
-          <div style="display: flex; flex-direction: column; gap: 20px;">
+          <div class="wf-stack-desktop">
             <div class="wf-card">
               <h3><span class="wf-tag">H3</span>Qui suis-je ?</h3>
               <p>Je m'appelle Wilson Bienvenu SOGBOSSI. Je débute dans le développement web avec l'envie de construire des sites simples, lisibles et adaptés à tous les écrans.</p>
